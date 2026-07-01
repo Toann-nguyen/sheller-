@@ -1,0 +1,136 @@
+.custome-modal-advance-income-bill-detail.ant-modal {
+    /* width: 600px !important; */
+    width: 100vw !important;
+    height: calc(100vh - 200px) !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.custome-modal-advance-income-bill-detail .ant-modal-content {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    border-radius: unset;
+    width: 900px;
+    height: 600px;
+}
+
+.custome-modal-advance-income-bill-detail .ant-modal-body {
+    width: 100%;
+    height: 100%;
+    position:  relative !important;
+}
+
+@media print {
+    .text-p11 {
+        font-size: 11px;
+        line-height: 14px;
+    }
+
+    .text-p18 {
+        font-size: 18px;
+        line-height: 28px;
+    }
+
+    .text-p20 {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .h-p78 {
+        height: 78px;
+    }
+
+    .h-p26 {
+        height: 26px;
+    }
+
+    .h-p40 {
+        height: 40px;
+    }
+
+    .w-p78 {
+        width: 78px;
+    }
+
+    .h-p40 {
+        height: 40px;
+    }
+    
+    .h-pfull {
+        height: 100%;
+    }
+
+    .w-p68 {
+        width: 68px;
+    }
+
+    .h-pauto {
+        height: auto;
+    }
+
+    .px-p8 {
+        padding-left: 32px;
+        padding-right: 32px;
+    }
+
+    .gap-p0 {
+        gap: 0;
+    }
+
+    .px-p4 {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .py-p4 {
+        padding-top: 16px;
+        padding-bottom: 16px;
+    }
+
+    .py-p1 {
+        padding-top: 4px;
+        padding-bottom: 4px;
+    }
+
+    .px-p1 {
+        padding-left: 4px;
+        padding-right: 4px;
+    }
+
+    .py-p3 {
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .px-p3 {
+        padding-left: 12px;
+        padding-right: 4p12;
+    }
+
+    .py-p6 {
+        padding-top: 24px;
+        padding-bottom: 24px;
+    }
+
+    .page-break {
+        page-break-before: always;
+    }
+
+    .gap-p1 {
+        gap: 4px;
+    }
+
+    .gap-p5 {
+        gap: 20px;
+    }
+
+    .hidden-print {
+        display: none;
+    }
+
+    .display-print {
+        display: block;
+    }
+}

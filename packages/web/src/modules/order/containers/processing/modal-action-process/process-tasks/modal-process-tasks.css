@@ -1,0 +1,8 @@
+.ant-action-process-tasks.ant-modal {
+    width: 900px !important;
+}
+
+.ant-action-process-tasks .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

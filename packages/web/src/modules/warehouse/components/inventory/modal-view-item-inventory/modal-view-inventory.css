@@ -1,0 +1,9 @@
+
+.ant-modal-view-inventory.ant-modal {
+    width: 900px !important;
+    height: auto ;
+}
+.ant-modal-view-inventory .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

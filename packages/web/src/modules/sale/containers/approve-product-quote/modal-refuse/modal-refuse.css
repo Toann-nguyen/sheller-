@@ -1,0 +1,9 @@
+.ant-refuse-single-quote-price.ant-modal {
+    width: 900px !important;
+    height: 520px
+}
+
+.ant-refuse-single-quote-price .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

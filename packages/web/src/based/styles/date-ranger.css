@@ -1,0 +1,170 @@
+.ranger-picker {
+    height: 24px;
+    align-items: flex-end;
+    border-bottom: 0px solid transparent;
+    border-top: 0px solid transparent;
+    border-left: 0px solid transparent;
+    border-right: 0px solid transparent;
+    padding: 0px;
+}
+
+.ant-picker,
+.ant-picker-input {
+    font-family: 'SF Pro Display', sans-serif;
+}
+
+.ranger-picker:hover {
+    height: 24px;
+}
+
+.ranger-picker .ant-picker-input-placehoder>input {
+    color: black;
+    padding: 0px;
+}
+
+.ranger-picker .ant-picker-range-separator {
+    padding: 0px 20px 4px 0px;
+}
+
+.ranger-picker .ant-picker-input:hover {
+    color: #009F72;
+}
+
+.ranger-picker.ant-picker {
+    line-height: 18px !important;
+    width: 220px;
+}
+
+.ranger-picker .ant-picker-clear {
+    right: 0px;
+}
+
+.ranger-picker .ant-picker-active-bar {
+    margin-left: 0px;
+    width: 80px;
+    background-color: #EBEBEB;
+}
+
+.ranger-picker .ant-picker-input-placeholder>input {
+    color: black !important;
+}
+
+.ranger-picker .ant-picker-cell-in-view .ant-picker-cell-in-range-hover {
+    background: #009F72 !important;
+}
+
+.ranger-picker-dropdown.ant-picker-dropdown .ant-picker-panel-container>div>div:nth-child(1)>div>div.ant-picker-body th:nth-child(6) {
+    color: red;
+}
+
+.ranger-picker-dropdown.ant-picker-dropdown .ant-picker-panel-container>div>div:nth-child(1)>div>div.ant-picker-body th:nth-child(7) {
+    color: red;
+}
+
+.ranger-picker-dropdown.ant-picker-dropdown .ant-picker-panel-container>div>div:nth-child(2)>div>div.ant-picker-body th:nth-child(6) {
+    color: red;
+}
+
+.ranger-picker-dropdown.ant-picker-dropdown .ant-picker-panel-container>div>div:nth-child(2)>div>div.ant-picker-body th:nth-child(7) {
+    color: red;
+}
+
+.ranger-picker-dropdown.ant-picker-dropdown .ant-picker-panel-container>div>div:nth-child(1)>div>div.ant-picker-header>div>button.ant-picker-month-btn:hover {
+    color: #009F72;
+}
+
+.ranger-picker-dropdown.ant-picker-dropdown .ant-picker-panel-container>div>div:nth-child(1)>div>div.ant-picker-header>div>button.ant-picker-year-btn:hover {
+    color: #009F72;
+}
+
+.ranger-picker-dropdown.ant-picker-dropdown .ant-picker-panel-container>div>div:nth-child(2)>div>div.ant-picker-header>div>button.ant-picker-month-btn:hover {
+    color: #009F72;
+}
+
+.ranger-picker-dropdown.ant-picker-dropdown .ant-picker-panel-container>div>div:nth-child(2)>div>div.ant-picker-header>div>button.ant-picker-year-btn:hover {
+    color: #009F72;
+}
+
+.ranger-picker-dropdown.ant-picker-dropdown .ant-picker-panel-container>div>div>div>div.ant-picker-header>div>button:hover {
+    color: #009F72;
+}
+
+.ranger-picker-single {
+    height: 24px;
+    border-bottom: 0px solid transparent;
+    border-top: 0px solid transparent;
+    border-left: 0px solid transparent;
+    border-right: 0px solid transparent;
+}
+
+.ranger-picker-single:hover {
+    height: 24px;
+}
+
+.ranger-picker-single.ant-picker {
+    line-height: 18px !important;
+    /* width: 90px; */
+}
+
+.ranger-picker-single .ant-picker-range .ant-picker-clear {
+    right: -20px;
+}
+
+.ranger-picker-single .ant-picker-range .ant-picker-active-bar {
+    margin-left: 0px;
+    width: 80px;
+    background-color: #009F72;
+}
+
+.ranger-picker-single-dropdown.ant-picker-dropdown .ant-picker-header-view {
+    line-height: 40px;
+}
+
+.ranger-picker-single-dropdown.ant-picker-dropdown .ant-picker-panel-container .ant-picker-body th:nth-child(6) {
+    color: red;
+}
+
+.ranger-picker-single-dropdown.ant-picker-dropdown .ant-picker-panel-container .ant-picker-body th:nth-child(7) {
+    color: red;
+}
+
+.ranger-picker-single-dropdown.ant-picker-dropdown .ant-picker-panel-container .ant-picker-body>table>tbody>tr>td:nth-child(6) {
+    color: red;
+}
+
+.ranger-picker-single-dropdown.ant-picker-dropdown .ant-picker-panel-container .ant-picker-body>table>tbody>tr>td:nth-child(7) {
+    color: red;
+}
+
+.ranger-picker-single-dropdown.ant-picker-dropdown .ant-picker-time-panel-column>li.ant-picker-time-panel-cell-selected .ant-picker-time-panel-cell-inner {
+    background-color: #EBF7F4;
+}
+
+.ranger-picker-single-dropdown.ant-picker-dropdown .ant-picker-footer>ul>li.ant-picker-ok>button {
+    border-color: #009F72;
+    background-color: #009F72;
+}
+
+.ranger-picker-single-dropdown.ant-picker-dropdown .ant-picker-footer>ul>li.ant-picker-now>a:hover {
+    color: #009F72;
+}
+
+.ranger-picker-single-dropdown.ant-picker-dropdown .ant-picker-date-panel>div.ant-picker-header>div>button.ant-picker-month-btn:hover {
+    color: #009F72;
+}
+
+.ranger-picker-single-dropdown.ant-picker-dropdown .ant-picker-date-panel>div.ant-picker-header>div>button.ant-picker-year-btn:hover {
+    color: #009F72;
+}
+
+.ranger-picker-single-dropdown.ant-picker-dropdown .ant-picker-footer>a {
+    color: inherit;
+}
+
+.ranger-picker-single-dropdown.ant-picker-dropdown .ant-picker-footer>a:hover {
+    color: #009F72;
+}
+
+.ranger-picker-single-dropdown.ant-picker-dropdown .ant-picker-header>div>button:hover {
+    color: #009F72;
+}

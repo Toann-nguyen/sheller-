@@ -1,0 +1,14 @@
+.modal-preview-contract .ant-modal-content {
+    padding: 0px;
+    border-radius: 0px;
+}
+
+.html-border-remove .dx-htmleditor dx-htmleditor.dx-htmleditor-outlined {
+    border: none;
+    border-color: white;
+}
+
+.dx-htmleditor.dx-htmleditor-outlined.dx-state-disabled,
+.dx-htmleditor.dx-htmleditor-outlined.dx-state-readonly {
+    border: none
+}

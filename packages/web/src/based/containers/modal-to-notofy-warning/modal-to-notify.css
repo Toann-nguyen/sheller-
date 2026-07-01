@@ -1,0 +1,8 @@
+.ant-modal-notify-warning.ant-modal {
+    width: 360px !important;
+}
+
+.ant-modal-notify-warning .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

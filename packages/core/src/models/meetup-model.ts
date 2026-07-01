@@ -1,0 +1,37 @@
+export class MeetupModel {
+    id?: number;
+    name?: string;
+    lead_id?: number;
+    customer_id?: number;
+    repeat_type?: number;
+    meetup_plan_id?: number;
+    assign_to_id?: number;
+    assign_to_name?: string;
+    phone?: string;
+    mail?: string;
+    purpose?: string;
+    type?: number;
+    time_start?: string;
+    time_end?: string;
+    is_active?: number;
+    created_at?: string;
+    status?: number;
+    address_name?: string;
+    address_type?: number;
+    address_specific?: string;
+    province?: string;
+    province_id?: string;
+    district?: string;
+    district_id?: number;
+    ward?: string;
+    ward_id?: string;
+    address?: string;
+    lat?: string;
+    lng?: string;
+    object_name?: string = undefined;
+    object_phone?: string = undefined;
+    object_mail?: string = undefined;
+    object_address?: string = undefined;
+    object_company?: string = undefined;
+    object_created_at?: string = undefined;
+}

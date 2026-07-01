@@ -1,0 +1,10 @@
+.ant-notification.ant-modal {
+    width: 400px !important;
+    height: 187px !important;
+}
+
+.ant-notification .ant-modal-content {
+    border-radius: 0;
+    padding: 0;
+}
+/* NotificationFeeOrderModal */

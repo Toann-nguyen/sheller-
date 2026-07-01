@@ -1,0 +1,16 @@
+{
+    "header": "Chat Report",
+    "time": "Time",
+    "export_report": "Export Report",
+    "contact": "Contact",
+    "send_sms": "Send SMS",
+    "employee": "Employee",
+    "sl_minutes": "Care Minutes",
+    "sl_contact_care": "Care Contacts",
+    "total": "Total",
+    "date": "By Date",
+    "month": "By Month",
+    "year": "By Year",
+    "contact_care": "Contact Care",
+    "time_care": "Time Care"
+}

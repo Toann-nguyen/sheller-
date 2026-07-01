@@ -1,0 +1,12 @@
+.print-hidden-list {
+    visibility: hidden;
+    position: fixed;
+    top: 0;
+}
+
+@media print {
+    .print-hidden-list {
+        visibility: visible;
+        position: unset;
+    }
+}

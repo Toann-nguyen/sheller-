@@ -1,0 +1,12 @@
+.detail-customer-modal.ant-modal {
+    width: 900px !important;
+}
+
+.detail-customer-modal .ant-modal-content {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center;
+    align-items: center; */
+    padding: 0;
+    border-radius: 0;
+}

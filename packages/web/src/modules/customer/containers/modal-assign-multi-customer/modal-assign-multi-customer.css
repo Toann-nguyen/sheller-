@@ -1,0 +1,11 @@
+.ant-assign-customer.ant-modal {
+    width: 900px !important;
+    height: 567px !important;
+}
+.ant-assign-customer .ant-modal-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}

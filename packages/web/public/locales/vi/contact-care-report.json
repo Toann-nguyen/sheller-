@@ -1,0 +1,22 @@
+{
+    "header": "Báo cáo cuộc gọi",
+    "time": "Thời gian",
+    "export_report": "Xuất báo cáo",
+    "all_employee": "Tất cả nhân viên",
+    "in_date": "Theo ngày",
+    "in_month": "Theo tháng",
+    "in_year": "Theo năm",
+    "call_number": "Số cuộc gọi",
+    "call_minutes": "Số phút gọi",
+    "no_reply": "Số cuộc không trả lời",
+    "reply":"Số cuộc trả lời",
+    "err": "Số cuộc lỗi",
+    "real_minutes": "Số phút gọi thực tế",
+    "wait_minutes" :"Số phút đợi",
+    "contact_number": "Số contact chăm sóc",
+    "date" : "Ngày",
+    "total" : "Tổng",
+    "total_call": "Tổng số cuộc gọi",
+    "employee": "Nhân viên"
+
+}

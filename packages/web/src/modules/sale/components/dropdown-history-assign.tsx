@@ -1,0 +1,41 @@
+import { Spin } from "antd";
+import { formatDateString } from "core-common";
+import { ListHistoryAssignProvider } from "core-modules";
+import { observer } from "mobx-react";
+import { useEffect, useMemo } from "react";
+import { useTranslation } from "react-i18next";
+interface IProps {
+    id: number;
+    asignAt?: string;
+}
+export const DropdownHistoryAssign = observer(({ id, asignAt }: IProps) => {
+    const [t] = useTranslation("common")
+    const [tC] = useTranslation("contact")
+    let provider = useMemo(() => {
+        let p = new ListHistoryAssignProvider(id!);
+        return p;
+    }, [])
+
+    useEffect(() => {
+        provider.refreshData();
+    }, [id, asignAt])
+
+    return <div className="w-60 h-40 bg-white border border-gray-50 shadow-lg flex flex-col overflow-y-auto">
+        {!provider.isFetchData && provider.data.map((item, index) =>
+            <div className="mx-3 py-3 flex flex-col border-b border-gray-100" key={index}>
+                <span className="text-lmd font-medium text-gray-700">{tC("assign_at")} {provider.data.length - index}: {item.care_by_name}</span>
+                <span className="text-sm text-gray-500">{formatDateString(item.created_at)}</span>
+            </div>
+        )}
+        {!provider.isFetchData && provider.data.length === 0 &&
+            <div className="w-full h-full flex justify-center items-center">
+                <span>{t('data_not_found')}</span>
+            </div>
+        }
+        {provider.isFetchData &&
+            <div className="w-full h-full flex justify-center items-center">
+                <Spin />
+            </div>
+        }
+    </div>
+})

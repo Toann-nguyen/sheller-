@@ -1,0 +1,19 @@
+.ant-choose-template.ant-modal {
+    width: 900px !important;
+    height: 500px !important;
+}
+
+.ant-choose-template .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}
+:where(.css-dev-only-do-not-override-1vtf12y).ant-tabs .ant-tabs-tab {
+    padding: 5px;
+}
+:where(.css-dev-only-do-not-override-1vtf12y).ant-tabs-top >.ant-tabs-nav .ant-tabs-ink-bar {
+    height: 1px;
+    background: #174291;
+}
+:where(.css-dev-only-do-not-override-1vtf12y).ant-tabs .ant-tabs-tab+.ant-tabs-tab {
+    margin: 0;
+}

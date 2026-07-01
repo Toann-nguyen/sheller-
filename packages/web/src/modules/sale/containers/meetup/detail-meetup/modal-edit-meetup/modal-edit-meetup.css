@@ -1,0 +1,9 @@
+.ant-edit-meetup.ant-modal {
+    width: 400px !important;
+    height: 567px !important;
+}
+
+.ant-edit-meetup .ant-modal-content {
+  border-radius: 0px;
+  padding: 0px;
+}

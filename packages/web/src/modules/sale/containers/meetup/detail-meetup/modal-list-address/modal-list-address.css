@@ -1,0 +1,9 @@
+.ant-list-address.ant-modal {
+    width: 900px !important;
+    height: 567px !important;
+}
+
+.ant-list-address .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

@@ -1,0 +1,32 @@
+{
+    "header": "Danh sách ngành hàng",
+    "add_new": "Thêm mới",
+    "search_category": "Nhập tên ngành hàng và mã ngành hàng",
+    "created_at_new": "Sắp xếp theo mới nhất",
+    "created_at_old": "Sắp xếp theo cũ nhất",
+    "update": "Cập nhật",
+    "move": "Di chuyển",
+    "delete": "Xóa",
+    "status": "Trạng thái",
+    "create_category": {
+        "emty_category": "Không có danh mục",
+        "name": "Tên ngành hàng",
+        "enter_name": "Nhập tên",
+        "code": "Mã ngành hàng",
+        "status": "Trạng thái",
+        "lock": "Khóa",
+        "unlock": "Hoạt động",
+        "avatar": "Ảnh đại diện",
+        "add_new": "Thêm mới",
+        "belong_to_category": "Thuộc ngành hàng",
+        "not_select": "Chưa chọn ngành hàng",
+        "cancel": "Hủy bỏ",
+        "save": "Lưu",
+        "error_name": "Vui lòng nhập tên",
+        "error_avatar": "Vui lòng chọn ảnh đại diện",
+        "create_success": "Thêm mới ngành hàng thành công",
+        "find_category": "Tìm kiếm ngành hàng",
+        "confirm": "Xác nhận",
+        "update_success": "Cập nhật ngành hàng thành công"
+    }
+}

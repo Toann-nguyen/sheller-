@@ -1,0 +1,89 @@
+{
+    "header":{
+    "header":"Giải pháp chuyển đổi số toàn diện cho các cơ sở giáo dục",
+    "desc": "Tối ưu chi phí vận hành cho các cơ sở giáo dục từ kinh doanh Khóa học Online đến các Trung tâm đào tạo, tuyển sinh. Giúp tăng trưởng doanh thu tối đa.",
+    "advise": "Đặt lịch tư vấn",
+    "register_demo": "Đăng kí Demo",
+    "edu_overview": "Giáo giục toàn diện"
+    
+    },
+    "contents": {
+        "header": "Lựa chọn giải pháp phù hợp nhất với doanh nghiệp của bạn",
+        "content1": "Tối ưu hóa tuyển sinh qua Telesale và Chăm sóc khách hàng",
+        "desc_ct1": "Bạn đang kinh doanh sản phẩm số, khóa học Online và sử dụng Telesale là phương thức chính. Bạn đang vận hành một trung tâm ngoại ngữ cần tối ưu hóa phòng tuyển sinh...? Giải pháp của chúng tôi sẽ giúp bạn:",
+        "label1_1": "Tối ưu hóa chất lượng phòng Telesale",
+        "desc1_1":"Giải pháp giúp bạn có thể quản trị contact tập trung, lọc trùng và phân chia contact cụ thể, kiểm soát được chất lượng nhân sự và chất lượng contact dễ dàng",
+        "label1_2": "Xây dựng, tối ưu hóa 'hệ thống' đánh giá chất lượng",
+        "desc1_2": "Chúng tôi sẽ xây dựng / tối ưu hóa hệ thống đánh giá chất lượng của phòng Telesale và chăm sóc khách hàng. Bạn có thể tối ưu chất lượng của từng khâu trong bán hàng và chăm sóc khách hàng",
+        "label1_3": "Giảm chi phí, tăng năng xuất tối đa",
+        "desc1_3": "Chúng tôi cũng cung cấp cho bạn công cụ hỗ trợ để bạn có thể: tiết kiệm thời gian làm việc giảm chi phí đầu tư hạ tầng, tăng nhiều lần số lượng học viên / khách hàng mà nhân sự Telesale hay Chăm sóc khách hàng của bạn chăm sóc trong 1 ngày",
+
+        "content2": "Tối ưu hóa tuyển sinh đa kênh cho trung tâm",
+        "desc_ct2": "Bạn đang tìm kiếm giải pháp để giúp trung tâm của mình có thể tuyển sinh đa kênh, vận hành một cách trơn chu, hiệu quả mà không mất quá nhiều công sức? Chúng tôi sẽ mang đến cho bạn những giải pháp:",
+        "label2_1": "Tiếp cận với học viên dễ dàng hơn trên đa kênh",
+        "desc2_1": "Bạn có thể tiếp cận học viên của mình trên đa kênh như: Telesale, Facebook cá nhân, Facebook Fanpage, Zalo cá nhân, Zalo OA, Tiktok,... trên cùng 1 nền tảng",
+        "label2_2": "Quản trị dữ liệu trung tâm, đa trung tâm tập trung trên 1 nền tảng",
+        "desc2_2": "Chúng tôi sẽ cung cấp cho bạn công cụ để bạn có thể quản trị kho hàng vật lý một cách dễ dàng. Bạn có thể thiết lập đa trung tâm trên 1 nền tảng. Dữ liệu thiết lập như: Nhân viên, học viên, sản phẩm vật lý... trên nhiều trung tâm, địa điểm khác nhau. Bạn không cần phải đến tận nơi để xem báo cáo. Tất cả được xử lý trên 1 hệ thống",
+
+        "content3": "Chuyển đổi số toàn diện cho chung tâm đào tạo",
+        "label3_1": "Giải pháp toàn diện cho khối văn phòng",
+        "desc3_1": "Giải pháp tối ưu hóa và quản lý năng xuất cho các khối: Tuyển sinh, Chăm sóc khách hàng, Quản lý kho vật lý, Tài chính kế toán.... Xây dựng, tối ưu Quy trình và đánh giá chất lượng cho mỗi bộ phận",
+        "label3_2": "Giải pháp quản lý giáo dục toàn diện",
+        "desc3_2": "Giải pháp kết nền tảng Ores và nền tảng CloudClass giúp bạn vận hành doanh nghiệp trên nền tảng số một cách toàn diện",
+
+        "content4": "Nền tảng dạy học trực tuyến hàng đầu Việt Nam",
+        "label4_1": "Đầy đủ nghiệp vụ sư phạm",
+        "desc4_1": "Nền tảng CloudClass mang đẩy đủ nghiệp vụ sư phạm mà bạn cần để thực hiện việc dạy và học chuyên nghiệp",
+        "label4_2": "Quản lý giáo dục toàn diện",
+        "desc4_2": "Bất kỳ nghiệp vụ nào cần thiết để vận hành trung tâm giáo dục chuyên nghiệp, CloudClass đều có thể đáp ứng",
+        "label4_3": "Đáp ứng được số lượng lớn học viên cùng lúc",
+        "desc4_3": "Cloudclass có thể đáp ứng trên 1 triệu + học viên tham gia hệ thống cùng lúc",
+        "label4_4": "Ứng dụng công nghệ mang đến chất lượng đào tạo tốt nhất",
+        "desc4_4": "Máy chủ được đặt ở nhiều trung tâm lớn tại Việt Nam, áp dụng công nghệ Streaming, Video conference, Công nghệ Điện toán đám mây, Công nghệ AI, Machine learning đảm bảo chất lượng đường truyền nhanh nhất, chất lượng hình ảnh tốt nhất"
+    },
+    "features":{
+        "header": "Tính năng cho từng giải pháp",
+
+        "admissions_label": "Tính năng dành cho tuyển sinh",
+        "admissions_desc1": "Tuyển sinh qua điện thoại",
+        "admissions_desc2": "Tuyển sinh qua Facebook cá nhân",
+        "admissions_desc3": "Tuyển sinh qua Facebook page",
+        "admissions_desc4": "Tuyển sinh qua Zalo cá nhân",
+        "admissions_desc5": "Tuyển sinh qua Zalo OA",
+        "admissions_desc6": "Lọc trùng contact",
+        "admissions_desc7": "Phân chia contact cho tưng sale",
+        "admissions_desc8": "Tổng đài call Center",
+        "admissions_desc9": "Ghi âm cuộc gọi",
+        "admissions_desc10": "Lưu trữ lịch sử CSKH",
+        "admissions_desc11": "Gửi Email CSKH",
+        "admissions_desc12": "Gửi SMS CSKH",
+        "admissions_desc13": "Thu hồi contact",
+        "admissions_desc14": "Báo giá",
+
+        "prod_label": "Quản trị sản phẩm",
+        "prod_desc1": "Danh sách sản phẩm",
+        "prod_desc2":"Quản trị đơn vị tính",
+        "prod_desc3": "Thiết lập giá",
+
+        "wh_label":"Tính năng kho",
+        "wh_desc1":"Quản trị đa kho",
+        "wh_desc2":"Xuất nhập kho",
+        "wh_desc3":"In phiếu xuất nhập kho",
+        "wh_desc4":"Kiểm kho",
+        "wh_desc5":"Quản lý đóng gói",
+        "wh_desc6":"Quản lý đặt hàng",
+        "wh_desc7":"Quản lý nhà cung cấp",
+        "wh_desc8":"Quản lý nhà phân phối",
+        "wh_desc9":"Luân chuyển kho",
+        "wh_desc10":"Quản lý bảo hành",
+
+        "acc_label": "Tính năng kế toán",
+        "acc_desc1": "Quản lý pt thanh toán",
+        "acc_desc2": "Quản lý tài khoản thanh toán",
+        "acc_desc3": "Lập phiếu thu",
+        "acc_desc4": "Đối soát phiếu thu",
+        "acc_desc5": "Hợp đồng học viên"
+
+    }
+ 
+}

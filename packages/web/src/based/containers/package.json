@@ -1,0 +1,6 @@
+{
+  "name": "web-container",
+  "private": true,
+  "license": "MIT",
+  "main": "index"
+}

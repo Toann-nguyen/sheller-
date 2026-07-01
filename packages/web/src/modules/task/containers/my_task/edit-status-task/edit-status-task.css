@@ -1,0 +1,10 @@
+.edit-status-task.ant-modal {
+    width: 600px !important;
+}
+.edit-status-task .ant-modal-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}

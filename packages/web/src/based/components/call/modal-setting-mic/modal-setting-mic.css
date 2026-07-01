@@ -1,0 +1,10 @@
+.ant-setting-mic.ant-modal {
+    width: 700px !important;
+}
+.ant-setting-mic .ant-modal-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}

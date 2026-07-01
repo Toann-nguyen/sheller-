@@ -1,0 +1,11 @@
+.ant-create-meetup.ant-modal {
+    width: 900px !important;
+    height: 567px !important;
+}
+.ant-create-meetup .ant-modal-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}

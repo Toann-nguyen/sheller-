@@ -1,0 +1,33 @@
+syntax = "proto3";
+
+message FaceUnknown {
+  string image = 1;
+  repeated float feature_map = 2;
+  uint64 timestamp = 3;
+  int32 unknown_id = 4;
+}
+
+message RegisterFace {
+  repeated float feature_map = 1;
+  string hash = 2;
+  int32 unknown_id = 3;
+}
+
+message RegisterFaceResponse {
+  bool success = 1;
+  string message = 2;
+}
+
+message FaceDetected {
+  string hash = 1;
+  uint64 timestamp = 2;
+}
+
+message WrapperMessage {
+  oneof msg {
+    FaceUnknown face_unknown = 1;
+    FaceDetected face_detected = 2;
+    RegisterFace register_face = 3;
+    RegisterFaceResponse register_face_response = 4;
+  }
+}

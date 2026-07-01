@@ -1,0 +1,20 @@
+{
+    "title": "Warehouse Outbound Details",
+    "export": "EXPORT",
+    "logo": "Company Logo",
+    "code": "Code",
+    "printer": "Print Warehouse Outbound",
+    "create_at": "Created Date",
+    "person_at": "Created By",
+    "warehouse": "Warehouse",
+    "manage_warehouse": "Manage Warehouse",
+    "person_export": "Person Exporting",
+    "date_export": "Date of Export",
+    "target_export": "Purpose of Export",
+    "customer": "Customer",
+    "orders": "Orders",
+    "create_order": "Order Creation Date",
+    "product/order": "Product/Order",
+    "label": "products/page",
+    "check_and_export": "Check & Export Items"
+}

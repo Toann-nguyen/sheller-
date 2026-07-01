@@ -1,0 +1,29 @@
+.custom-tabs .ant-tabs-ink-bar {
+    background-color: green;
+    
+}
+
+/* Màu chữ cho các tab */
+.custom-tabs .ant-tabs-nav .ant-tabs-tab {
+    color: gray; /* Màu chữ mặc định */
+    font-size: 16px; /* Kích thước chữ mong muốn */
+    border-b : 1px solid black
+}
+
+/* Màu chữ cho các tab được chọn */
+.custom-tabs .ant-tabs-nav .ant-tabs-tab-active .ant-tabs-tab-btn {
+    color: #058c52; /* Thay đổi màu chữ khi được chọn */
+}
+
+.custom-tabs .ant-tabs-nav .ant-tabs-tab-active:focus .ant-tabs-tab-btn {
+    color: #058c52; /* Màu chữ khi focus vào tab đã được chọn */
+    
+}
+.ant-tabs-nav-wrap {
+    border-bottom : 1px solid #E2E2E2
+}
+
+:where(.css-dev-only-do-not-override-k7429z).ant-tabs .ant-tabs-tab-btn:focus:not(:focus-visible), :where(.css-dev-only-do-not-override-k7429z).ant-tabs .ant-tabs-tab-remove:focus:not(:focus-visible), :where(.css-dev-only-do-not-override-k7429z).ant-tabs .ant-tabs-tab-btn:active, :where(.css-dev-only-do-not-override-k7429z).ant-tabs .ant-tabs-tab-remove:active {
+    color: #058c52;
+    
+}

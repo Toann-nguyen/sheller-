@@ -1,0 +1,11 @@
+.modal-update-level-kpi-for-sale.ant-modal {
+    width: 900px !important;
+    height: 600px !important;
+}
+.modal-update-level-kpi-for-sale .ant-modal-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}

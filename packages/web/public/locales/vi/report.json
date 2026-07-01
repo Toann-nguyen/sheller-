@@ -1,0 +1,14 @@
+{
+    "calling": {
+        "header": "Báo cáo thời lượng cuộc gọi",
+        "time": "Thời gian",
+        "staff": "Nhân viên",
+        "field_name": "Mục lục",
+        "total_discussed": "Số Phút Gọi Thực Tế",
+        "total_waiting_time": "Số phút đợi",
+        "total_call": "Tổng Số Cuộc Gọi",
+        "total_answer": "Số cuộc gọi trả lời",
+        "no_answer": "Số cuộc gọi không trả lời",
+        "error_call": "Số cuộc lỗi"
+    }
+}

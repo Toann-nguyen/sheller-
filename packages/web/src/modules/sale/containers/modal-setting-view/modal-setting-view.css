@@ -1,0 +1,7 @@
+.modal-setting-view.ant-modal {
+    width: 900px !important;
+}
+
+.modal-setting-view .ant-modal-content {
+    padding: 0px;
+}

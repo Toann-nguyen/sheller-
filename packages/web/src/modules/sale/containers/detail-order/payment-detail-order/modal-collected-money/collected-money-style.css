@@ -1,0 +1,9 @@
+.collected-money.ant-modal {
+    width: 900px !important;
+    height: 567px !important;
+}
+
+.collected-money .ant-modal-content {
+    border-radius: 0;
+    padding: 0;
+}

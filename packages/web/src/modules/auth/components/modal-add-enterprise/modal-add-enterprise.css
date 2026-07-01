@@ -1,0 +1,7 @@
+.ant-add-enterprise.ant-modal {
+    width: 400px !important;
+    height: 360px !important;
+}
+.ant-add-enterprise .ant-modal-content{
+    padding: 0;
+}

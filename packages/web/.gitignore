@@ -1,0 +1,11 @@
+.DS_Store
+dist
+dist-ssr
+*.local
+node_modules
+public/index.js
+public/index.js.map
+public/index.css
+public/index.css.map
+*.lock
+package-lock.json

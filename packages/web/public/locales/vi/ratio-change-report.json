@@ -1,0 +1,17 @@
+{
+    "header": "Tỉ lệ chuyển đổi",
+    "date_send": "Ngày giao",
+    "export_report": "Xuất báo cáo",
+    "cycle": "Chu kì",
+    "date": "ngày",
+    "normal": "TRUNG BÌNH",
+    "enter_date": "Nhập số ngày",
+    "apply": "Áp dụng",
+    "notes": "Lưu ý: Chỉ hỗ trợ số ngày nhỏ hơn 30",
+    "add_date": "Tùy chọn",
+    "created_at": "Ngày sản xuất",
+    "assign_date": "Ngày bàn giao",
+    "level_transition_date": "Ngày chuyển đổi cuối cùng",
+    "tracker": "Bộ tracker",
+    "medium": "Trung bình"
+}

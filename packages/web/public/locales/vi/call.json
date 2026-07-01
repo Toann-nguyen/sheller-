@@ -1,0 +1,17 @@
+{
+    "ringring": "Đang gọi...",
+    "busy": "Máy bận",
+    "end_call": "Kết thúc",
+    "setting": "Cài đặt",
+    "sound": "Loa",
+    "off": "Đang tắt",
+    "good": "Tín hiệu tốt",
+    "next": "Tiếp theo",
+    "back": "Trước đó",
+    "view_detail": "Xem chi tiết Contact",
+    "view_detail_customer": "Xem chi tiết Customer",
+    "clear_all": "Đóng tất cả Tab",
+    "close_error_in_calling": "Không thể đóng do đang có cuộc gọi với contact này",
+    "error_microphone": "Không tìm thấy microphone trên máy của bạn hoặc bạn chưa cấp quyền. Vui lòng kiểm tra lại!",
+    "duplicate_call": "Bạn đang trong một cuộc gọi. Vui lòng kết thúc cuộc gọi hiện tại để thực hiện cuộc gọi mới"
+}

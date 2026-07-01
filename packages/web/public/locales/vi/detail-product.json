@@ -1,0 +1,18 @@
+{
+    "detail-product-modal": {
+        "title": "Chọn thuộc tính sản phẩm",
+        "rate": "đánh giá",
+        "buy": "đã bán",
+        "unit": "Đơn vị tính",
+        "quantity": "Số lượng",
+        "add_to_cart": "Thêm vào giỏ hàng",
+        "buy_now": "Bán ngay",
+        "information": "THÔNG TIN CHI TIẾT",
+        "description": "MÔ TẢ SẢN PHẨM",
+        "not_information": "Sản phẩm chưa có thông tin chi tiết!",
+        "not_description": "Sản phẩm chưa có mô tả!",
+        "error_select_config": "Vui lòng chọn thuộc tính sản phẩm",
+        "add_product_success": "Đã thêm sản phẩm vào giỏ hàng",
+        "product_not_setting_price": "Không thể bán do sản phẩm chưa được thiết lập giá!"
+    }
+}

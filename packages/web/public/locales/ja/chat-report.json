@@ -1,0 +1,16 @@
+{
+    "header": "チャットレポート",
+    "time": "時間",
+    "export_report": "レポートをエクスポート",
+    "contact": "コンタクト",
+    "send_sms": "SMSを送信",
+    "employee": "従業員",
+    "sl_minutes": "ケア時間（分）",
+    "sl_contact_care": "ケアコンタクト",
+    "total": "合計",
+    "date": "日付別",
+    "month": "月別",
+    "year": "年別",
+    "contact_care": "コンタクトケア",
+    "time_care": "ケア時間"
+}

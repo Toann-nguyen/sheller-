@@ -1,0 +1,9 @@
+.ant-confirm.ant-modal {
+    width: 400px !important;
+    height: 152px !important;
+    top: 300px;
+}
+.ant-confirm .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

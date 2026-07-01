@@ -1,0 +1,11 @@
+.tooltip-title {
+    font-weight: medium;
+    font-size: 14px;
+    margin-bottom: 5px;
+    color : black;
+    text-align: center
+}
+
+.tooltip-content {
+    font-size: 14px;
+}

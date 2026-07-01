@@ -1,0 +1,7 @@
+.print-package-bill-modal.ant-modal {
+    width: 900px !important;
+}
+.print-package-bill-modal .ant-modal-content {
+    padding: 0px;
+    border-radius: 0px;
+}

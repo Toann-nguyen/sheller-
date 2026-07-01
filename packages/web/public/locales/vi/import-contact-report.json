@@ -1,0 +1,14 @@
+{
+    "header": "Báo cáo nhập contact",
+    "time": "Thời gian",
+    "export_report": "Xuất báo cáo",
+    "contact_import_quantities": "Số contact nhập",
+    "contact_quantity_duplicate": "Số contact trùng",
+    "import_times": "Số lần nhập",
+    "total": "Tổng",
+    "source_contact": "Nguồn contact",
+    "contact_chanel": "Kênh contact",
+    "marketer_name": "Tên marketer",
+    "enter_contact_employee": "Nhập contact theo nhân viên",
+    "date": "Ngày"
+}

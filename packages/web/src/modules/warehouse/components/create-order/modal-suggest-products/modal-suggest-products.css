@@ -1,0 +1,8 @@
+.ant-suggest-product.ant-modal {
+    width: 900px !important;
+    height: 540px !important;
+}
+.ant-suggest-product .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

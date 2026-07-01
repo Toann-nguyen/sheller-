@@ -1,0 +1,58 @@
+.ant-tabs-tabpane .ant-tabs-tabpane-active {
+  min-height: 0px;
+  height: 100%;
+}
+
+.ant-tabs-content {
+  height: 100%;
+}
+
+.ant-tabs {
+  height: 100%;
+  /* font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+  'Noto Sans', sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+  'Noto Color Emoji'; */
+  font-family: 'SF Pro Display', sans-serif;
+}
+
+.ant-modal {
+  font-family: 'SF Pro Display', sans-serif;
+}
+
+.ant-tabs-tabpane {
+  height: 100%;
+}
+
+:where(.css-dev-only-do-not-override-10ed4xt).ant-collapse .ant-collapse-content>.ant-collapse-content-box {
+  padding: 12px;
+}
+
+.ant-dropdown {
+  font-family: 'SF Pro Display', sans-serif;
+}
+
+:where(.css-dev-only-do-not-override-txh9fw).ant-tabs-card>.ant-tabs-nav .ant-tabs-tab-active,
+:where(.css-dev-only-do-not-override-txh9fw).ant-tabs-card>div>.ant-tabs-nav .ant-tabs-tab-active {
+  background: #EEF3FE;
+}
+
+:where(.css-dev-only-do-not-override-txh9fw).ant-tabs-card.ant-tabs-top>.ant-tabs-nav .ant-tabs-tab-active,
+:where(.css-dev-only-do-not-override-txh9fw).ant-tabs-card.ant-tabs-top>div>.ant-tabs-nav .ant-tabs-tab-active {
+  border-bottom: 0px
+}
+
+
+.base-ant-model .ant-modal-content {
+  padding: 0;
+}
+
+:where(.css-dev-only-do-not-override-qnu6hi).ant-dropdown .ant-dropdown-menu,
+:where(.css-dev-only-do-not-override-qnu6hi).ant-dropdown-menu-submenu .ant-dropdown-menu {
+  padding: 0px;
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+:where(.css-dev-only-do-not-override-qnu6hi).ant-dropdown .ant-dropdown-menu .ant-dropdown-menu-item {
+  border-radius: 0px;
+}

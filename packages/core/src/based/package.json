@@ -1,0 +1,6 @@
+{
+  "name": "core-base",
+  "private": true,
+  "license": "MIT",
+  "main": "index"
+}

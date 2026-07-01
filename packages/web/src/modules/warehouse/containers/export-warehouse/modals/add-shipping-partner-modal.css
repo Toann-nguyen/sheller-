@@ -1,0 +1,7 @@
+.add-shipping-partner-modal.ant-modal {
+    width: 900px !important;
+}
+.add-shipping-partner-modal .ant-modal-content {
+    padding: 0px;
+    border-radius: 0px;
+}

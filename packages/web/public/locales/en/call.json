@@ -1,0 +1,12 @@
+{
+    "ringring": "Calling...",
+    "busy": "Busy",
+    "end_call": "End Call",
+    "setting": "Settings",
+    "sound": "Sound",
+    "off": "Off",
+    "good": "Good signal",
+    "close_error_in_calling": "Unable to close due to an ongoing call with this contact",
+    "error_microphone": "Microphone not found on your device or you haven't granted permission. Please check again!",
+    "duplicate_call": "You are currently in a call. Please end the current call to make a new one."
+}

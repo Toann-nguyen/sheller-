@@ -1,0 +1,7 @@
+.ant-create-box-template.ant-modal {
+    width: 900px !important;
+}
+.ant-create-box-template .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

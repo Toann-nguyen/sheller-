@@ -1,0 +1,11 @@
+
+.list-reaction-message-modal.ant-modal {
+    width: 600px !important;
+}
+.list-reaction-message-modal .ant-modal-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}

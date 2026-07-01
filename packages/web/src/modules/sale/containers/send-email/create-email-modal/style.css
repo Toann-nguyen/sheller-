@@ -1,0 +1,9 @@
+.ant-content-modal {
+    width: 900px !important;
+    height: 545px
+}
+
+.ant-content-modal .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

@@ -1,0 +1,9 @@
+
+.ant-state-solution.ant-modal {
+    width: 900px !important;
+    height: auto ;
+}
+.ant-state-solution .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

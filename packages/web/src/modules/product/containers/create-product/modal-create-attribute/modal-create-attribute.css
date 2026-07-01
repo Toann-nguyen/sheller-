@@ -1,0 +1,7 @@
+.ant-create-attribute.ant-modal {
+    width: 900px !important;
+}
+.ant-create-attribute .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

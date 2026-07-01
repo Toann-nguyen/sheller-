@@ -1,0 +1,11 @@
+.modal-setup-pack.ant-modal {
+    /* width: 400px !important; */
+}
+
+.modal-setup-pack .ant-modal-content {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center;
+    align-items: center; */
+    padding: 0;
+}

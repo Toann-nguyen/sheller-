@@ -1,0 +1,9 @@
+.ant-refuse {
+    width: 900px !important;
+    height: 520px
+}
+
+.ant-refuse .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

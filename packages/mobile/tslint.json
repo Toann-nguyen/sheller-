@@ -1,0 +1,111 @@
+{
+  "defaultSeverity": "error",
+  "extends": [
+    "tslint:recommended",
+    "tslint-config-standard",
+    "tslint-react",
+    "tslint-config-prettier"
+  ],
+  "jsRules": {},
+  "rules": {
+    "ordered-imports": [
+      false
+    ],
+    "object-literal-sort-keys": [
+      false
+    ],
+    "no-console": false,
+    "no-empty-interface": false,
+    "jsx-no-lambda": false,
+    "jsx-boolean-value": false,
+    "member-access": false,
+    "curly": false,
+    "one-variable-per-declaration": false,
+    "prefer-const": false,
+    "variable-name": false,
+    "comment-format": false,
+    "max-classes-per-file": false,
+    "no-string-literal": false,
+    "jsx-self-close": false,
+    "no-var-requires": false,
+    "no-bitwise": false
+  },
+  "rulesDirectory": [],
+  "settings": {
+    "import/resolver": {
+      "alias": {
+        "map": [
+          [
+            "app-component",
+            "./src/components"
+          ],
+          [
+            "app-assets",
+            "./src/assets"
+          ],
+          [
+            "app-common",
+            "./src/based/common"
+          ],
+          [
+            "app-common",
+            "./src/configs-server"
+          ],
+          [
+            "app-store",
+            "./src/mobx-store"
+          ],
+          [
+            "core-store",
+            "../core/src/stores"
+          ],
+          [
+            "core-server",
+            "../core/src/models"
+          ],
+          [
+            "core-server",
+            "../core/src/based/servers"
+          ],
+          [
+            "core-config",
+            "../core/src/based/configs"
+          ],
+          [
+            "core-realm",
+            "./src/realm"
+          ],
+          [
+            "core-modules",
+            "../core/src/modules"
+          ],
+          [
+            "core-base",
+            "../core/src/based"
+          ],
+          [
+            "core-assets",
+            "../core/src/based/assets"
+          ]
+        ],
+        "extensions": [
+          ".ts",
+          ".js",
+          ".jsx",
+          ".json"
+        ]
+      },
+      "node": {
+        "paths": [
+          "./src"
+        ],
+        "extensions": [
+          ".js",
+          ".jsx",
+          ".ts",
+          ".tsx"
+        ]
+      }
+    }
+  }
+}

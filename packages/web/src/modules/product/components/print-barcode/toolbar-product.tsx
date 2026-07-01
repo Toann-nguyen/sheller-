@@ -1,0 +1,195 @@
+import { Dropdown, Modal, Spin } from "antd";
+import classNames from "classnames";
+import { CURRENCY_MONEY } from "core-assets";
+import { currencyFormat } from "core-common";
+import { ListProductVariantOnlyProvider, PrintBarcodeProductsContextType } from "core-modules";
+import { IProduct } from "core-server";
+import { debounce } from "debounce";
+import { observer } from "mobx-react";
+import { useContext, useEffect, useMemo, useRef, useState } from "react";
+import { useTranslation } from "react-i18next";
+import InfiniteScroll from 'react-infinite-scroll-component';
+import { ModalChoiceQuickProducts } from "src/based/containers/modal-choice-quick-products/modal-choice-quick-products";
+import { IconBase, ImageView } from "web-components";
+// import "./modal-choice-quick-products/modal-choice-quick-products.css";
+interface IProps {
+    context: any
+}
+export const ToolbarProduct = observer(({ context }: IProps) => {
+    const [t, i18n, ready] = useTranslation('common')
+    const [isActiveDropdonw, setActiveDropdonw] = useState(false);
+    const [keyword, setKeyword] = useState();
+    const inputRef = useRef<any>();
+    const divRef = useRef<HTMLDivElement>(null)
+    const [closeModalQuick, onCloseModalQuick] = useState<boolean>(false)
+    const { addProductItem } = useContext(context) as PrintBarcodeProductsContextType
+    const onChangeKeyword = debounce((value) => {
+        setKeyword(value)
+    }, 500)
+
+    const onSelectItem = (items: IProduct[]) => {
+        addProductItem(items);
+        setActiveDropdonw(false);
+    }
+
+
+    useEffect(() => {
+        const handleKeyDown = (event) => {
+            if (event.key === 'F2') {
+                onCloseModalQuick(true);
+            }
+            if (event.key === 'F1') {
+                inputRef.current.focus();
+                setActiveDropdonw(true);
+            }
+        };
+
+        window.addEventListener('keydown', handleKeyDown);
+        window.eventEmiter.on("add_product_print_barcode", () => {
+            inputRef.current.focus();
+            setActiveDropdonw(true);
+            divRef.current?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+        });
+        return () => {
+            window.removeEventListener('keydown', handleKeyDown);
+            window.eventEmiter.off("add_product_print_barcode", () => {
+                inputRef.current.focus();
+                setActiveDropdonw(true);
+                divRef.current?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+            });
+        };
+    }, []);
+
+    return <div
+        ref={divRef}
+        onClick={(e) => e.stopPropagation()} className="flex flex-row w-full justify-between px-3 mt-1  bg-gray-50 pb-2 pt-1">
+        <Dropdown
+            overlayStyle={{ zIndex: 99999 }}
+            placement='bottomLeft'
+            trigger={['click']}
+            dropdownRender={()=><SelectProduct
+                keyword={keyword}
+                onSelect={onSelectItem} />}
+            open={isActiveDropdonw}
+            onOpenChange={(value) => setActiveDropdonw(value)}
+        >
+            <div className="border-b-[1px] w-[500px] border-gray-500 flex flex-row items-center space-x-2">
+                <IconBase icon="search-outline" size={16} />
+                <input
+                    // autoFocus
+                    placeholder={t('search_product_scan')!}
+                    ref={inputRef}
+                    // onBlur={onBlurChange}
+                    onChange={(e) => {
+                        onChangeKeyword(e.target.value);
+                        e.stopPropagation();
+                    }}
+                    className={`focus:outline-none bg-transparent focus:ring-2 
+                    focus:ring-transparent text-black text-md
+                    h-6 w-full hover:none`}
+                // onFocus={() => {
+                //     setActiveDropdonw(true);
+                // }}
+                />
+            </div>
+        </Dropdown>
+        <button
+            onClick={() => onCloseModalQuick(true)}
+        >
+            <span className="text-lxs font-normal text-blue-400">{t('choice_quick')}</span>
+        </button>
+        <Modal
+            closable={false}
+            open={closeModalQuick}
+            footer={null}
+            onCancel={() => {
+                onCloseModalQuick(false);
+            }}
+            className='ant-product-quick'
+        >
+            <ModalChoiceQuickProducts onCloseModal={(value) => onCloseModalQuick(value)} onSelect={onSelectItem} />
+        </Modal>
+    </div>
+})
+
+interface ISelectProductProps {
+    onSelect?: (item: IProduct[]) => void;
+    keyword?: string;
+}
+
+const SelectProduct = observer(({ onSelect, keyword }: ISelectProductProps) => {
+    const [t, i18n, ready] = useTranslation('common')
+
+    let provider = useMemo(() => {
+        let p = new ListProductVariantOnlyProvider();
+        p.pageSize = 5;
+        return p;
+    }, [])
+
+    useEffect(() => {
+        provider.refreshData();
+    }, [])
+
+    useEffect(() => {
+        provider.setFilter({ query: keyword })
+        provider.refreshData()
+    }, [keyword])
+
+    const onSelectItem = (item: IProduct) => {
+        onSelect && onSelect([item])
+    }
+
+    return <div onClick={(e) => e.stopPropagation()} className="w-[700px] h-[300px] bg-white flex flex-col rounded-b  border shadow-lg shadow-cyan-500/50 ">
+        <div id={"product-fix-other-scroll"} className="flex flex-col w-full overflow-y-auto">
+            {provider.data.length > 0 &&
+                <InfiniteScroll
+                    dataLength={provider.data.length} //This is important field to render the next data
+                    next={() => {
+                        provider.fetchMore()
+                    }}
+                    scrollThreshold={-50}
+                    hasMore={provider.hasMore}
+                    // refreshFunction={data_provider.refreshData}
+                    loader={<div className="w-full items-center justify-center flex">
+                        <Spin />
+                    </div>}
+                    scrollableTarget="product-fix-other-scroll"
+                >
+                    {provider.data.map((item, index) =>
+                        <button
+                            onClick={() => onSelectItem(item)}
+                            key={index} className="text-ellipsis overflow-hidden w-full flex flex-row px-3 py-2 hover:bg-gray-100 space-x-1.5 border-b-[1px] border-gray-100">
+                            {item?.image_ids && item?.image_ids.length > 0 ?
+                                <ImageView id={item.image_ids[0]} className="w-16 h-9" />
+                                :
+                                <img className="w-16 h-9 border object-cover"
+                                    src="/images/logo.png"
+                                />
+                            }
+                            <div className="flex flex-col w-full text-left space-y-1">
+                                <span className="text-lmd font-medium text-black line-clamp-1">{item.name}</span>
+                                <span className="text-lxs">{item.sku}</span>
+                                <div className="flex flex-row w-full">
+                                    <div className="w-3/12">
+                                        <span className="text-lxs">{t('barcode')}: {item.barcode}</span>
+                                    </div>
+                                    <div className="w-5/12">
+                                        <span className="text-lxs">{t('desc_warehouse')}: {item.saleable_text}/{item.qty_text} | {t('saleable')}: {item.saleable_text}</span>
+                                    </div>
+                                    <div className="w-4/12 text-right">
+                                        <span className="text-lxs">{t('price')}: {currencyFormat(item.price)} {CURRENCY_MONEY.VND}</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </button>
+                    )}
+                </InfiniteScroll>
+            }
+            {provider.isFetchData &&
+                <div className={classNames("w-full items-center justify-center flex ", { "h-[300px]": provider.data.length === 0 })}>
+                    <Spin />
+                </div>
+            }
+        </div>
+    </div>
+})

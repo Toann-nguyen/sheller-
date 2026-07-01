@@ -1,0 +1,14 @@
+:where(.css-dev-only-do-not-override-1vtf12y).ant-modal,
+:where(.css-dev-only-do-not-override-1vtf12y).ant-dropdown,
+:where(.css-dev-only-do-not-override-1vtf12y)[class^="ant-dropdown-menu"], 
+:where(.css-dev-only-do-not-override-1vtf12y)[class*=" ant-dropdown-menu"] {
+    font-family: 'SF Pro Display', sans-serif !important;
+}
+.add-account-modal.ant-modal {
+    width: 600px !important;
+    height: 481px !important;
+}
+.add-account-modal .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

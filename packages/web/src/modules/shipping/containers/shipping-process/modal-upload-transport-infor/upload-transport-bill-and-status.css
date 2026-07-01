@@ -1,0 +1,8 @@
+.ant-upload-transport-bill-and-status.ant-modal {
+    width: 900px !important;
+}
+
+.ant-upload-transport-bill-and-status .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

@@ -1,0 +1,11 @@
+
+.modal-rename-conversation.ant-modal {
+    width: 600px !important;
+}
+.modal-rename-conversation .ant-modal-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}

@@ -1,0 +1,18 @@
+{
+    "title": "Quản lý thẻ",
+    "add_new": "Thêm mới",
+    "tag": "Thẻ",
+    "edit": "Sửa thẻ",
+    "short_name": "Tên rút gọn",
+    "error_short_name": "Vui lòng nhập tên rút gọn",
+    "error_length_short_name": "Tên rút gọn cần ít nhất 1 ký tự và nhiều nhất 10 ký tự",
+    "error_name": "Vui lòng nhập tên đầy đủ",
+    "error_length_name": "Tên đầy đủ cần ít nhất 2 ký tự và nhiều nhất 36 ký tự",
+    "error_color": "Vui lòng chọn màu thẻ",
+    "enter_short_name": "Nhập tên rút gọn",
+    "enter_fullname": "Nhập tên đầy đủ",
+    "full_name": "Tên đầy đủ",
+    "color_tag": "Chọn màu thẻ",
+    "save": "Lưu lại",
+    "cancel": "Hủy bỏ"
+}

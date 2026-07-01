@@ -1,0 +1,12 @@
+
+export enum SHIPPING_PROCESSING_TYPE {
+    ALL = 0,
+    WAITING_PICK = 1,
+    HAS_BILL_OF_LADING = 2,
+    SHIPPING = 3,
+    SHIPPING_TO_CUSTOMER = 4,
+    ERROR = 5,
+    CUSTOMER_RECEIVED = 6,
+    OUT_OF_DATE = 7,
+    ROLLBACK = 8
+}

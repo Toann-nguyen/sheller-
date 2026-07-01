@@ -1,0 +1,23 @@
+{
+    "header": "Bảng chuyển đối trạng thái",
+    "date_send": "Ngày giao",
+    "export_report": "Xuất báo cáo",
+    "product": "Sản phẩm",
+    "show": "Hiển thị",
+    "have": "Có",
+    "accumulated": "Lũy kế",
+    "still": "Còn",
+    "use": "Dùng",
+    "err_data": "Vui lòng chọn sản phẩm để xem bảng chuyển đổi trạng thái",
+    "soucer": "Nguồn contact",
+    "channel": "Kênh contact",
+    "employee_care": "Nhân viên chăm sóc",
+    "cancel": "Bỏ lọc",
+    "apply": "Áp dụng",
+    "date_of_manufacture": "Ngày sản xuất",
+    "medium": "TRUNG BÌNH",
+    "tracker": "Bộ tracker",
+    "created_at": "Ngày sản xuất",
+    "assign_date": "Ngày bàn giao",
+    "level_transition_date": "Ngày chuyển đổi cuối cùng"
+}

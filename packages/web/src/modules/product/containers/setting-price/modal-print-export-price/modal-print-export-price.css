@@ -1,0 +1,9 @@
+.ant-print-export-price.ant-modal {
+    width: 900px !important;
+    top: 50px;
+}
+
+.ant-print-export-price .ant-modal-content {
+    padding: 0px;
+    border-radius: 0px;
+}

@@ -1,0 +1,18 @@
+{
+    "detail-product-modal": {
+        "title": "製品属性を選択",
+        "rate": "評価",
+        "buy": "販売済み",
+        "unit": "単位",
+        "quantity": "数量",
+        "add_to_cart": "カートに追加",
+        "buy_now": "今すぐ購入",
+        "information": "詳細情報",
+        "description": "商品の説明",
+        "not_information": "製品に詳細情報はありません！",
+        "not_description": "製品に説明がありません！",
+        "error_select_config": "製品の属性を選択してください",
+        "add_product_success": "商品がカートに追加されました",
+        "product_not_setting_price": "価格が設定されていないため、商品を販売できません！"
+    }
+}

@@ -1,0 +1,30 @@
+export enum IMAGE_CONVERT_SIZE {
+    XXLARGE = '350:230', 
+    XLARGE = '300:200', 
+    LARGE = '250:166', 
+    MEDIUM = '200:133',
+    SMALL = '150:100',
+    XSMALL = '100:67',
+    XXSMALL = '50:33'
+}
+
+export enum IMAGE_VIEW_SIZE {
+    XXLARGE = '_350_230', 
+    XLARGE = '_300_200', 
+    LARGE = '_250_166', 
+    MEDIUM = '_200_133',
+    SMALL = '_150_100',
+    _SMALL = '_150_84',
+    XSMALL = '_100_67',
+    XXSMALL = '_50_33'
+}
+
+export const ImageSizeList = [
+    IMAGE_CONVERT_SIZE.XXLARGE, 
+    IMAGE_CONVERT_SIZE.XLARGE, 
+    IMAGE_CONVERT_SIZE.LARGE, 
+    IMAGE_CONVERT_SIZE.MEDIUM, 
+    IMAGE_CONVERT_SIZE.SMALL,
+    IMAGE_CONVERT_SIZE.XSMALL,  
+    IMAGE_CONVERT_SIZE.XXSMALL
+]

@@ -1,0 +1,31 @@
+{
+    "header": "カテゴリーリスト",
+    "add_new": "新規追加",
+    "search_category": "カテゴリー名とコードを入力してください",
+    "created_at_new": "新しい順で並び替え",
+    "created_at_old": "古い順で並び替え",
+    "update": "更新",
+    "move": "移動",
+    "delete": "削除",
+    "status": "ステータス",
+    "create_category": {
+        "name": "カテゴリー名",
+        "enter_name": "名前を入力",
+        "code": "カテゴリーコード",
+        "status": "ステータス",
+        "lock": "ロック",
+        "unlock": "アンロック",
+        "avatar": "アバター",
+        "add_new": "新規追加",
+        "belong_to_category": "カテゴリーに属する",
+        "not_select": "未選択",
+        "cancel": "キャンセル",
+        "save": "保存",
+        "error_name": "名前を入力してください",
+        "error_avatar": "アバターを選択してください",
+        "create_success": "カテゴリーが正常に追加されました",
+        "find_category": "カテゴリーを検索",
+        "confirm": "確認",
+        "update_success": "カテゴリーが正常に更新されました"
+    }
+}

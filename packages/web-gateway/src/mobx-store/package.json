@@ -1,0 +1,6 @@
+{
+  "name": "web-gateway-store",
+  "private": true,
+  "license": "MIT",
+  "main": "index"
+}

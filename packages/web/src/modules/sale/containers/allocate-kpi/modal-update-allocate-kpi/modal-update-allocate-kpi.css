@@ -1,0 +1,11 @@
+.ant-update-allocate-kpi.ant-modal {
+    width: 900px !important;
+    height: 600px !important;
+}
+.ant-update-allocate-kpi .ant-modal-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}

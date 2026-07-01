@@ -1,0 +1,7 @@
+.modal-setting-view-customer.ant-modal {
+    width: 900px !important;
+}
+
+.modal-setting-view-customer .ant-modal-content {
+    padding: 0px;
+}

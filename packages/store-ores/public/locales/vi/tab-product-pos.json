@@ -1,0 +1,121 @@
+{
+    "header": {
+        "pos_tea": "POS trà đá",
+        "desc": "Chỉ từ 1k/ngày, khỏi phải lo đếm tiền",
+        "advise": "Đặt lịch tư vấn",
+        "register_demo": "Đăng ký Demo",
+        "pos": "POS",
+        "introduce": "Giới thiệu",
+        "price_list": "Bảng giá",
+        "suport": "Hỗ trợ"
+    },
+    "contents": {
+        "value_for_customer": "Giá trị mang đến cho khách hàng",
+        "advise": "Đặt lịch tư vấn",
+
+        "content1": "Lên đơn nhanh chóng - Giảm thời gian xếp hàng chờ đợi",
+        "label1_1":"Lên đơn nhanh chóng",
+        "desc1_1": "Chỉ với một thao tác, bạn có thể tạo đơn hàng cho khách hàng tại điểm bán. Hoặc khách hàng có thể tự lên đơn bằng màn hình POS",
+
+        "content2": "Dễ dàng quản lý tiền, tránh thiếu sót",
+        "label2_1": "Tích hợp tất cả các cổng thanh toán",
+        "desc2_1": "Ores tích hợp với tất cả các cổng thanh toán online giúp khách hàng của bạn thanh toán đơn giản dễ dàng",
+
+        "content3": "Chuyên nghiệp hóa việc bán hàng",
+        "label3_1":"Tối đa việc bán hàng",
+        "desc3_1": "Bạn có thể sử dụng Ores trên tất cả các thiết bị máy bán, di động. Và cũng có thể kết nối tất cả các thiết bị như máy in bill, máy quét mã vạch, két đựng tiện để việc bán hàng chuyên nghiệp và nhanh chóng hơn",
+
+        "content4": "Nắm bắt hàng tồn dễ dàng hơn, tránh thất thoát mất hàng",
+        "label4_1": "Quản lý kho hiệu quả",
+        "desc4_1": "Việc sử dụng mã  barcode để quản lý sản phẩm giúp bạn kiểm tồn kho sản phẩm dễ dàng hơn. Và việc kiểm kho tự động diễn ra dễ dàng cùng với mã rfid",
+
+        "content5": "Chiếm trọn trái tim khách hàng khó tính",
+        "label5_1" :"Xuất hóa đơn dễ dàng",
+        "desc5_1": "Nhà bán hàng có thể xuất hóa đơn điện bằng một thao tác đơn giản trên phần mềm"
+
+        
+    },
+     "salient_features": {
+        "header": "Tính năng nổi bật của chúng tôi",
+        "check1": "Bán hàng trực tiếp tại cửa hàng, điểm bán",
+        "check2": "Thanh toán dễ dàng tích hợp mọi kênh thanh toán",
+        "check3": "Tương thích với mọi thiết bị phần cứng",
+        "check4": "Quản lý hàng hóa bằng mã barcode, mã rfid",
+        "check5": "Báo cáo bán hàng chi tiết đến từng chỉ số",
+        "comment": "99.9% Customer Satisfaction based on 750+ reviews and 20,000 Objective Resource",
+        "question": "Bạn có bất kỳ câu hỏi nào, hãy liên hệ với chúng tôi",
+        "call_number": "+024 73 032 333",
+        "advise" :"Đặt lịch tư vấn"
+     },
+     "suitable_POS": {
+        "header": "Giải pháp Ores POS dành cho",
+        "label1" : "Cửa hàng, chuỗi bán lẻ ",
+        "label2": "Đồ ăn nhanh",
+        "label3": "Quán coffee, đồ uống"
+     },
+     "suitables": {
+        "header": "Sản phẩm phù hợp với",
+        "desc1": "Cửa hàng tạp hóa, chuỗi bán lẻ",
+        "desc2": " Cừa hàng / chuỗi cửa hàng thời trang",
+        "desc3": "Siêu thị điện máy",
+        "desc4": "Đồ gia dụng",
+        "desc5": "Nhà hàng, quán Cafe",
+        "desc6": "Cửa hàng tạp hóa, chuỗi bán lẻ"
+
+     },
+     "price_list": {
+        "header": "Bảng giá Ores POS",
+        "desc": "Chỉ từ 1k/ngày, khỏi phải lo đếm tiền",
+        "Standard": "Standard",
+        "Profesional": "Profesional",
+        "Enterprise": "Enterprise",
+        "person": "Người",
+        "month": "Tháng",
+        "buy_two_year": "Mua 2 năm chỉ còn",
+        "use_max_five":" Số lượng người dùng tối đa 5 người",
+        "unlimited": "Không giới hạn người dùng",
+        "advise": "Đặt lịch tư vấn",
+        "store": "cửa hàng",
+        "feature": "Tính năng",
+        "s_desc1": "Tính năng thanh toán",
+        "s_desc2": "Quản lý phương thức thanh toán",
+        "s_desc3": "Tính tiền thừa",
+        "s_desc4": "Xuất hóa đơn",
+        "s_desc5": "Full tính năng Quản lý sản phẩm",
+        "p_desc1" :"Đầy đủ tính năng của gói Standard",
+        "p_desc2": "Quản lý đa điểm bán",
+        "p_desc3" :"Quản lý 1 kho hàng",
+        "p_desc4": "Full tính năng quản lý kho",
+        "e_desc1": "Không giới hạn tính năng",
+        "e_desc2": "Không giới hạn kho hàng"
+     },
+     "features": {
+      "header": "Tính năng",
+      "pos_label": "POS",
+      "pos_desc1": "Thanh toán",
+      "pos_desc2": "Quản lý PT thanh toán",
+      "pos_desc3": "Tính tiền thừa",
+      "pos_desc4": "Xuất hóa đơn",
+      "pos_desc5": "Quản lý đa điểm bán",
+      "wh_label": "Tính năng kho",
+      "wh_desc1": "Quản trị đa kho",
+      "wh_desc2": "Xuất nhập kho",
+      "wh_desc3": "In phiếu xuất nhập kho",
+      "wh_desc4": "Kiểm kho",
+      "wh_desc5": "Quản lý đóng gói",
+      "wh_desc6": "Quản lý đặt hàng",
+      "wh_desc7": "Quản lý nhà cung cấp",
+      "wh_desc8": "Quản lý nhà phân phối",
+      "wh_desc9": "Luân chuyển kho",
+      "wh_desc10": "Quản lý bảo hành",
+      
+      "ftpos_label": "Tính năng POS",
+      "ftpos_desc1": "Danh sách sản phẩm",
+      "ftpos_desc2": "Quản trị đơn vị tính",
+      "ftpos_desc3": "Quản trị ngành hàng",
+      "ftpos_desc4": "Thiết lập giá",
+      "ftpos_desc5": "In mã vạch sản phẩm",
+      "ftpos_desc6": "Quản lý bảo hành",
+      "ftpos_desc7": "Quản trị thuế"
+  }
+    }

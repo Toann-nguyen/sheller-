@@ -1,0 +1,16 @@
+.custom-dots .slick-dots {
+    position: absolute;
+    bottom: -30%;
+    right: -40%;
+}
+
+.custom-dots .slick-dots li {
+    margin: 0;
+}
+
+.custom-dots .slick-dots li button:before {
+    text-align: center;
+    font-size: 10px;
+    line-height: 10px;
+    color: gray
+}

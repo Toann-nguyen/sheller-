@@ -1,0 +1,8 @@
+.modal-template-rfid.ant-modal {
+    width: 900px !important;
+}
+
+.modal-template-rfid .ant-modal-content {
+    padding: 0px;
+    border-radius: 0px;
+}

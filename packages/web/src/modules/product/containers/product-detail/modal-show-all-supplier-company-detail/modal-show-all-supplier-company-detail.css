@@ -1,0 +1,21 @@
+
+.custome-modal-show-supplier.ant-modal {
+    width: 100vw !important;
+    height: calc(100vh - 300px) !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.custome-modal-show-supplier .ant-modal-content {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    border-radius: unset;
+    width: 900px;
+}
+
+.custome-modal-show-supplier .ant-modal-content .ant-modal-body {
+    width: 900px;
+    height: 496px;
+}

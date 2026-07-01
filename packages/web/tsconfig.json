@@ -1,0 +1,98 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "noFallthroughCasesInSwitch": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": true,
+    "paths": {
+      "core/*": [
+        "../core/*"
+      ],
+      "web-components": [
+        "./src/based/components"
+      ],
+      "web-container": [
+        "./src/based/containers"
+      ],
+      "web-store": [
+        "./src/mobx-store"
+      ],
+      "web-assets": [
+        "./src/based/assets"
+      ],
+      "web-common": [
+        "./src/based/common"
+      ],
+      "core-context": [
+        "../core/src/based/context"
+      ],
+      "core-service": [
+        "../core/src/based/services"
+      ],
+      "core-common": [
+        "../core/src/based/common"
+      ],
+      "core-model": [
+        "../core/src/models"
+      ],
+      "core-store": [
+        "../core/src/stores"
+      ],
+      "core-server": [
+        "../core/src/based/servers"
+      ],
+      "core-config": [
+        "../core/src/based/configs"
+      ],
+      "core-modules": [
+        "../core/src/modules"
+      ],
+      "core-base": [
+        "../core/src/based"
+      ],
+      "core-assets": [
+        "../core/src/based/assets"
+      ],
+      "react-vrm-ws-connector": [
+        "../vrm-ws-connector"
+      ]
+    },
+    "target": "esnext",
+    "noImplicitReturns": true,
+    "noImplicitThis": true,
+    "noImplicitAny": false,
+    "importHelpers": true,
+    "strictNullChecks": true,
+    "noUnusedLocals": false,
+    "baseUrl": "./",
+    "types": [
+      "vite/client"
+    ],
+  },
+  "include": [
+    "src",
+    "../core/src/based/common/util/code-gernerate.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "./node_modules",
+    "./node_modules/*",
+    "./node_modules/@types/node/index.d.ts",
+  ]
+}

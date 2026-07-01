@@ -1,0 +1,9 @@
+.ant-products-order.ant-modal {
+    width: 900px !important;
+    height: 560px !important;
+}
+
+.ant-products-order .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

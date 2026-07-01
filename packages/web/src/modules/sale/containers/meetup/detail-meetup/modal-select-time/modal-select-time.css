@@ -1,0 +1,9 @@
+.ant-time.ant-modal {
+    width: 400px !important;
+    height: 180px !important;
+}
+
+.ant-time .ant-modal-content {
+    border-radius: 0px;
+    padding: 0px;
+}

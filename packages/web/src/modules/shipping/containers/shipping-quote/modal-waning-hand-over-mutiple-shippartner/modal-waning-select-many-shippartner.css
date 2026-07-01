@@ -1,0 +1,8 @@
+.ant-modal-waning-select-many-shippartner.ant-modal {
+    width: 600px !important;
+}
+
+.ant-modal-waning-select-many-shippartner .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

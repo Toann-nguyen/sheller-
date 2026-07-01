@@ -1,0 +1,6 @@
+{
+    "name": "web-common",
+    "private": true,
+    "license": "MIT",
+    "main": "index"
+  }

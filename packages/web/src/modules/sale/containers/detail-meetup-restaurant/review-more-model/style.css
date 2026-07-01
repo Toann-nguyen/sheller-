@@ -1,0 +1,9 @@
+.modal-review-more.ant-modal {
+    width: 900px !important;
+    height: 600px !important;
+}
+
+.modal-review-more .ant-modal-content {
+    padding: 0px;
+    border-radius: 0%;
+}

@@ -1,0 +1,19 @@
+{
+    "list": {
+        "title": "Đối soát phiếu thu",
+        "status": "Trạng thái",
+        "no_pay": "Chưa thanh toán",
+        "paying": "Đang thanh toán",
+        "pay_done": "Đã thanh toán",
+        "cancel": "Hủy bỏ",
+        "all": "Tất cả",
+        "done": "Thành công",
+        "check": "Xác minh lại",
+        "new": "Chưa đối soát",
+        "faild": "Thất bại",
+        "created_at_new": "Ngày tạo: mới -> cũ",
+        "created_at_old": "Ngày tạo: cũ -> mới",
+        "payment_at_new": "Ngày thanh toán: mới -> cũ",
+        "payment_at_old": "Ngày thanh toán: cũ -> mới"
+    }
+}

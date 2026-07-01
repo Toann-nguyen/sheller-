@@ -1,0 +1,21 @@
+{
+    "header": "コンタクトケアレポート",
+    "time": "時間",
+    "export_report": "レポートをエクスポート",
+    "all_employee": "すべての従業員",
+    "in_date": "日付別",
+    "in_month": "月別",
+    "in_year": "年別",
+    "call_number": "通話数",
+    "call_minutes": "通話時間（分）",
+    "no_reply": "未応答数",
+    "reply": "応答数",
+    "err": "エラー数",
+    "real_minutes": "実際の通話時間",
+    "wait_minutes": "待機時間（分）",
+    "contact_number": "ケア対象コンタクト数",
+    "date": "日付",
+    "total": "合計",
+    "total_call": "合計通話数",
+    "employee": "従業員"
+}

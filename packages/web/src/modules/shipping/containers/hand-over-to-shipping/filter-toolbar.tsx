@@ -1,0 +1,78 @@
+import { HandOverToShipContextType } from 'core-modules';
+import { observer } from 'mobx-react';
+import { useContext } from 'react';
+import { useTranslation } from 'react-i18next';
+import { Colors } from 'web-assets';
+import { ButtonBase, IconBase } from 'web-components';
+import { FilterSelectEmployeeCreated } from './filter-advance-good-hand-over/filter-select-employee-created';
+import { FilterSelectUsersCreated } from './filter-advance-good-hand-over/filter-select-users-export';
+import { FilterSelectShippingPartner } from './filter-select-shipping-partner';
+
+interface IProps {
+    context: any
+}
+
+export const FilterToolbar = observer(({ context }: IProps) => {
+    const [t, i18n, ready] = useTranslation('warehouse', { keyPrefix: 'export_list' });
+    const { filter, onRefresh, setFilter, isShowFilter } = useContext(
+        context
+    ) as HandOverToShipContextType;
+
+    const onApplyFilter = () => {
+        onRefresh();
+    }
+
+    const onReomveFilter = () => {
+        filter.users_created = []
+        filter.users_export = []
+    }
+
+    return (
+        <div className='flex flex-col'>
+            <div className='flex flex-col w-full h-auto px-3 border-t-[1px] border-gray-100 pt-[10px]'>
+                <div className='flex flex-row items-center mb-2'>
+                    <IconBase icon='delivery-outline' size={12} color={Colors.gray[500]} />
+                    <span className='text-lmd text-gray-500 ml-[2px] mr-3'>{t('shipping_partner')}:</span>
+                    <div className='flex flex-row items-center space-x-2'>
+                        <FilterSelectShippingPartner />
+                    </div>
+                </div>
+            </div>
+            {isShowFilter && <div className='flex flex-col border-t border-gray-100 px-3 py-2'>
+                <div className='flex flex-row items-center space-x-2 mb-2'>
+                    <div className='flex flex-row space-x-1 items-center'>
+                        <IconBase icon='collectmoney-outline' size={12} color={Colors.gray[500]} />
+                        <span className='text-lmd text-gray-500 ml-[2px] mr-3'>{t('creater')}:</span>
+                    </div>
+                    <div className="flex flex-row space-x-1 flex-1 items-center">
+                        <FilterSelectEmployeeCreated />
+                    </div>
+                </div>
+                <div className='flex flex-row items-center space-x-2 mb-2'>
+                    <div className='flex flex-row space-x-1 items-center'>
+                        <IconBase icon='collectmoney-outline' size={12} color={Colors.gray[500]} />
+                        <span className='text-lmd text-gray-500 ml-[2px] mr-3'>{t('exporter')}:</span>
+                    </div>
+                    <div className="flex flex-row space-x-1 flex-1 items-center">
+                        <FilterSelectUsersCreated />
+                    </div>
+                </div>
+                <div className='border-gray-100 border-t flex flex-row p-2 justify-end space-x-2'>
+                    <ButtonBase
+                        label={t('cancel_filter') || ''}
+                        size='xs'
+                        onClick={() => onReomveFilter()}
+                        template='ActionBase'
+                    />
+                    <ButtonBase
+                        label={t("apply") || ""}
+                        size='xs'
+                        onClick={() => onApplyFilter()}
+                        template='ActionBlue'
+                        iconLeft='complete'
+                    />
+                </div>
+            </div>}
+        </div>
+    );
+});

@@ -1,0 +1,8 @@
+app_identifier("com.appows.ios") # The bundle identifier of your app
+apple_id("nghiant@ows.com.vn") # Your Apple Developer Portal username
+
+itc_team_id("119138144") # App Store Connect Team ID
+team_id("SAAJG3ANPM") # Developer Portal Team ID
+
+# For more information about the Appfile, see:
+#     https://docs.fastlane.tools/advanced/#appfile

@@ -1,0 +1,8 @@
+.ready-package-modal.ant-modal {
+    width: 900px !important;
+}
+
+.ready-package-modal .ant-modal-content {
+    padding: 0px;
+    border-radius: 0px;
+}

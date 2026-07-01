@@ -1,0 +1,8 @@
+.ant-mutiple-order-select.ant-modal {
+    width: 900px !important;
+    height: auto !important;
+}
+.ant-mutiple-order-select .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

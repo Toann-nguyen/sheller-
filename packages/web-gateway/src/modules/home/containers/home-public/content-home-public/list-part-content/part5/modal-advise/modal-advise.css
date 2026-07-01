@@ -1,0 +1,8 @@
+.ant-advise.ant-modal {
+    width: 1200px !important;
+    height: 760px
+}
+.ant-advise .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

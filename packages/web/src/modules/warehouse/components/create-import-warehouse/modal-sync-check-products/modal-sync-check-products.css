@@ -1,0 +1,8 @@
+.ant-sync-check-products.ant-modal {
+    width: 900px !important;
+    height: 600px !important;
+}
+.ant-sync-check-products .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

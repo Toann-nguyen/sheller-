@@ -1,0 +1,9 @@
+.ant-detail-address.ant-modal {
+    width: 900px !important;
+    height: 567px !important;
+}
+
+.ant-detail-address .ant-modal-content {
+    border-radius: 0px;
+    padding: 0px;
+}

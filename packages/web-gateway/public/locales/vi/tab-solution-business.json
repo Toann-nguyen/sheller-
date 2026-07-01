@@ -1,0 +1,55 @@
+{
+    "header": {
+        "header": "Kinh doanh đa điểm chạm, chinh phục vạn đơn hàng",
+        "desc": "Giải pháp giúp bạn tối ưu hoá kinh doanh đa kênh trên 1 nền tảng duy nhất. Thực hiện nhiều thao tác chăm sóc khách hàng và bán hàng trên 1 màn hình thông minh và dễ dàng. Giúp bạn bán hàng nhanh hơn, nhiều hơn",
+        "business": "Kinh doanh đa điểm chạm",
+        "business_desc": "Kinh doanh đa điểm chạm, chinh phục vạn đơn hàng"
+    },
+    "contents": {
+        "header": "Giải pháp sẽ giúp bạn",
+
+        "content1": "'Chạm' với khách hàng thông qua Telesale",
+        "label1_1": "Giải pháp chuyên biệt hoá cho Telesale",
+        "desc1_1":"Bạn có thể vừa gọi vừa ghi chú thông tin khách hàng ngay trên hệ thống. Tự động lưu trữ lịch sử chăm sóc khách hàng, ghi âm cuộc gọi giúp bạn tối ưu kịch bản chăm sóc khách hàng một cách tốt nhất",
+        "label1_2": "Tích hợp tổng đài Call Center",
+        "desc1_2":"Giúp bạn thực hiện cuộc gọi nhanh hơn, tiện lợi hơn, tiết kiệm chi phí hơn",
+
+        "content2": "'Chạm' với khách hàng trên Facebook, Zalo",
+        "label2_1": "Vừa nhắn tin, vừa bán hàng trên 1 nền tảng",
+        "desc2_1": "Bạn vừa có thể chat với khách hàng trên Facebook cá nhân, Facebook Fanpage, Zalo cá nhân,Zalo OA, vừa có thể thực hiện đặt đơn hàng trên màn hình dễ dàng. Việc này giúp đồng bộ khoá khách hàng trên Facebook, Zalo lên hệ thống một cách nhanh chóng",
+
+        "content3": "'Chạm' với khách hàng trên sàn TMĐT",
+        "label3_1": "Đồng bộ hoá dữ liệu trên các sàn TMĐT",
+        "desc3_1": "Giải pháp hỗ trợ khách hàng đồng bộ hoá sản phẩm từ sàn TMĐT lên hệ thống dễ dàng. Quản trị đơn hàng ngay trên hệ thống",
+        "label3_2": "Chat với khách hàng trên sàn ngay trong hệ thống",
+        "desc3_2": "Chúng tôi đang phát triển thêm tính năng chat trực tiếp với khách hàng trên Sàn TMĐT ngay trên nền tảng",
+
+        "content4": "Đồng bộ thông tin khách hàng trên đa nền tảng",
+        "label4_1": "Bán hàng nhanh hơn",
+        "desc4_1": "Giải pháp của chúng tôi áp dụng công nghệ AI Deep Learning cho phép bạn nhận biết cùng một khách hàng khi khách hàng tương tác với bạn trên đa nền tảng. Giúp bạn tối ưu chi phí marketing, tối ưu thời gian chăm sóc khách hàng, tối ưu kịch bản chốt khách hàng. Giúp bán hàng nhanh hơn",
+        
+        "content5": "Dễ dàng mở rộng thị trường",
+        "label5_1": "Bán hàng nhanh hơn",
+        "desc5_1": "Giải pháp mang lại sự tiện lợi thực sự khi nhân viên của bạn vừa có thể gọi điện trực tiếp trên nền tảng, vừa chat với khách hàng trên Facebook, Zalo ngay trên màn hình Sale. Nhân viên của bạn sẽ ko mất nhiều thời gian và công sức vì phải mở quá nhiều cửa sổ làm việc cùng lúc.",
+
+        "content6": "Lên đơn nhanh chóng trong mỗi điểm chạm",
+        "label6_1": "Lên đơn nhanh chóng",
+        "desc6_1": "Tại mỗi 'điểm chạm' với khách hàng, nền tảng đều tích hợp tính năng gửi thông tin sản phẩm, báo giá cho khách hàng. Tích hợp tính năng lên đơn hàng nhanh chóng, giúp nhân viên của. bạn bán hàng ở bất kỳ thời điểm  và 'điểm chạm' nào"
+    },
+    "features": {
+        "care_label": "Chăm sóc khách hàng",
+        "care_desc1": "Chăm sóc qua điện thoại",
+        "care_desc2": "Bán hàng qua Facebook cá nhân",
+        "care_desc3": "Bán hàng qua Facebook page",
+        "care_desc4": "Chăm sóc qua Zalo cá nhân",
+        "care_desc5": "Chăm sóc qua Zalo OA",
+        "care_desc6": "Email chăm sóc khách hàng",
+        "care_desc7": "SMS chăm sóc khách hàng",
+        "care_desc8": "Tổng đài call Center CSKH",
+        "care_desc9": "Nhắc lịch chăm sóc khách hàng",
+        "care_desc10": "Báo giá",
+        "care_desc11": "Lên đơn",
+        "care_desc12": "Bán hàng trên Sàn TMĐT",
+        "care_desc13": "Lưu lịch sử chăm sóc khách hàng"
+    }
+}

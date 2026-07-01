@@ -1,0 +1,20 @@
+{
+    "title": "出庫詳細",
+    "export": "出庫",
+    "logo": "企業のロゴ",
+    "code": "コード",
+    "printer": "出庫伝票を印刷",
+    "create_at": "作成日",
+    "person_at": "作成者",
+    "warehouse": "倉庫",
+    "manage_warehouse": "倉庫管理",
+    "person_export": "出庫者",
+    "date_export": "出庫日",
+    "target_export": "出庫目的",
+    "customer": "顧客",
+    "orders": "注文",
+    "create_order": "注文作成日",
+    "product/order": "製品/注文",
+    "label": "製品/ページ",
+    "check_and_export": "チェック & 出庫"
+}

@@ -1,0 +1,8 @@
+.ant-update-order.ant-modal {
+    width: 900px !important;
+}
+
+.ant-update-order .ant-modal-content {
+    border-radius: 0;
+    padding: 0;
+}

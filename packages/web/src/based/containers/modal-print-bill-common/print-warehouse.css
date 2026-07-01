@@ -1,0 +1,17 @@
+.bill-export-footer--real {
+    display: none;
+}
+
+.bill-export-footer--fake {
+    display: block;
+}
+
+@media print {
+    .bill-export-footer--real {
+        display: block;
+    }
+
+    .bill-export-footer--fake {
+        display: none;
+    }
+}

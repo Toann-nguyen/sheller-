@@ -1,0 +1,124 @@
+{
+    "header": {
+    "header": "Chuyển đổi số phù hợp",
+    "header1": "Chìa khoá của sự thành công",
+    "desc": "Chúng tôi không hướng tới chuyển đổi số dàn chải mà lựa chọn giải pháp chuyển đổi số phù hợp nhất với nhu cầu và mong muốn của Doanh nghiệp. Giúp Doanh nghiệp có những công cụ tốt nhất cho sự phát triển bền vững trong tương lai",
+    "advise": "Đặt lịch tư vấn",
+    "register_demo": "Đăng ký Demo",
+    "digital_conversition": "Chuyển đổi số"
+    },
+    "contents": {
+        "header": "Giải pháp sẽ giúp bạn",
+        "advise": "Đặt lịch tư vấn",
+
+        "content1": "Quản lý dữ liệu tập trung trên 1 nền tảng",
+        "label1_1": "Giải pháp quản lý data tập trung",
+        "desc1_1": "Giúp bạn quản trị data, khách hàng, thông tin sản phẩm.... trên cùng 1 nền tảng",
+        "label1_2": "Giải pháp kinh doanh đa kênh tập trung",
+        "desc1_2": "Bán hàng bằng Telesale, Facebook cá nhân, Fanpage, Zalo cá nhân, OA, Tiktok, Sàn TMĐT... được tích hợp tập trung",
+        "label1_3": "Giải pháp quản lý đa kho tập trung",
+        "desc1_3": "Giúp bạn quản lý nhiều kho hàng ở nhiều nơi cùng lúc với hệ thống quả lý thông minh",
+        "label1_4": "Giải pháp quản lý đa điểm bán tập trung",
+        "desc1_4": "Giúp bạn quản lý nhiều điểm bán ở nhiều nơi cùng lúc",
+        "label1_5": "Quản lý đối tác, nhà cung cấp, nhà phân phối, hệ thống đại lý tập trung",
+        "desc1_5": "Tất cả có trên 1 nền tảng",
+
+        "content2": "Tối ưu hoá quy trình, nghiệp vụ phòng ban - liên phòng ban",
+        "label2_1": "Giải pháp giúp tối ưu hoá quy trình từng phòng ban",
+        "desc2_1": "Bán hàng, Mua hàng, Chăm sóc khách hàng, Kho bãi, Giao vận, Tài chính kế toán, .... giúp từng phòng ban hoạt động tối ưu nhất",
+        "label2_2": "Giải pháp tối ưu hoá quy trình liên phòng ban",
+        "desc2_2": "Áp dụng công nghệ đảm bảo việc vận hành doanh nghiệp diễn ra thông suốt và đạt hiệu quả cao",
+
+        "content3": "Không cần chuyên viên IT để vận hành, sử dụng dễ dàng",
+        "label3_1": "Dễ dàng sử dụng",
+        "desc3_1": "Bạn có thể sử dụng dễ dàng trên nền tảng web / Mobile app mà không cần cài đặt phức tạp",
+        "label3_2": "Thao tác trên 1 màn hình",
+        "desc3_2": "Bạn có thể thao tác nhiều nghiệp vụ cùng lúc trên 1 màn hình, không cần mở thêm cửa sổ mới",
+
+        "content4": "Tiết kiệm chi phí",
+        "label4_1": "Không cần đầu tư xây dựng một phần mềm riêng",
+        "desc4_1": "Chúng tôi xây dựng giải pháp phù hợp nhất với doanh nghiệp của bạn, đảm bảo những tính năng bạn cần",
+        "label4_2": "Không cần quá nhiều công cụ hỗ trợ",
+        "desc4_2": "Giải pháp của chúng tôi giải quyết được hầu hết nhu cầu của doanh nghiệp, bạn không cần dùng đến phần mềm nào khác",
+
+        "content5": "Bảo mật tuyệt đối",
+        "label5_1": "An toàn khi sử dụng",
+        "desc5_1": "Áp dụng các tiêu chuẩn bảo mật và mã hóa. Vận hành theo tiêu chuẩn 27001/2013. Hạ tầng được đầu tư bài bàn, đặt ở các trung dữ liệu lớn, đạt tiêu chuẩn Tier 3 theo chuẩn Quốc Tế",
+        "label5_2": "Dịch vụ tuyệt vời",
+        "desc5_2": "Có dịch vụ theo chuẩn SLA 20000"
+    },
+    "features": {
+        "sell_label":"Tính năng bán hàng",
+        "sell_desc1":"Bán hàng qua điện thoại",
+        "sell_desc2": "Bán hàng qua Facebook cá nhân",
+        "sell_desc3": "Bán hàng qua Facebook page",
+        "sell_desc4": "Bán hàng qua Zalo cá nhân",
+        "sell_desc5": "Bán hàng qua Zalo OA",
+        "sell_desc6": "Lọc trùng contact",
+        "sell_desc7": "Phân chia contact cho tưng sale",
+        "sell_desc8": "Thu hồi contact",
+        "sell_desc9": "Tổng đài call Center",
+        "sell_desc10": "Ghi âm cuộc gọi",
+        "sell_desc11": "Lưu trữ lịch sử CSKH",
+        "sell_desc12": "Gửi Email CSKH",
+        "sell_desc13": "Gửi SMS CSKH",
+        "sell_desc14": "Báo giá",
+        "sell_desc15": "Lên đơn",
+
+        "wh_label": "Tính năng kho",
+        "wh_desc1": "Quản trị đa kho",
+        "wh_desc2": "Xuất nhập kho",
+        "wh_desc3": "In phiếu xuất nhập kho",
+        "wh_desc4": "Kiểm kho",
+        "wh_desc5": "Quản lý tồn kho",
+        "wh_desc6": "Quản lý đóng gói",
+        "wh_desc7": "Quản lý đặt hàng",
+        "wh_desc8": "Quản lý nhà phân phối",
+        "wh_desc9": "Quản lý nhà cung cấp",
+        "wh_desc10": "Luân chuyển kho",
+        "wh_desc11": "Quản lý bảo hành",
+
+        "prod_label": "Quản trị sản phẩm",
+        "prod_desc1": "Danh sách sản phẩm",
+        "prod_desc2": "Quản trị đơn vị tính",
+        "prod_desc3": "Quản trị ngành hàng",
+        "prod_desc4": "Thiết lập giá",
+        "prod_desc5": "In mã vạch sản phẩm",
+        "prod_desc6": "Quản lý bảo hảnh",
+        "prod_desc7": "Quản lý thuế",
+
+        "customer_label":" Quản lý khách hàng",
+        "customer_desc1": "Danh sách khách hàng",
+        "customer_desc2": "Nhóm khách hàng",
+
+        "shipping_label": "Tính năng vận chuyển",
+        "shipping_desc1": "Quản lý đơn vị vận chuyển",
+        "shipping_desc2": "Trạng thái vận chyển",
+        "shipping_desc3": "Thời gian vận chuyển",
+        "shipping_desc4": "Vận đơn",
+        "shipping_desc5": "Đối soát đơn hàng",
+
+        "acc_label": "Tính năng kế toán",
+        "acc_desc1": "Quản lý pt thanh toán",
+        "acc_desc2": "Quản lý tài khoản thanh toán",
+        "acc_desc3": "Lập phiếu thu",
+        "acc_desc4": "Đối soát phiếu thu",
+        "acc_desc5": "In hóa đơn thanh toán",
+
+        "pos_label1": "Tính năng POS",
+        "pos_desc1": "Thanh toán",
+        "pos_desc2": "Quản lý phương thức thanh toán",
+        "pos_desc3": "Tính tiền thừa",
+        "pos_desc4": "Xuất hóa đơn",
+        "pos_desc5": "Quản lý đa điểm bán"
+    },
+
+
+    "suitable": {
+        "header": "Giải pháp Ores dành cho",
+        "label1" : "Doanh  nghiệp sản xuất ",
+        "label2": "Doanh nghiệp phân phối",
+        "label3": "Doanh nghiệp thương mại"
+     }
+    
+}

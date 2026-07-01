@@ -1,0 +1,126 @@
+{
+    "header": {
+        "header": "Giải pháp xây dựng và quản trị hàng ngàn đại lý, cộng tác viên trên một nền tảng",
+        "desc": "Giúp bạn xây dựng và quản trị hàng ngàn đại lý, công tác viên một cách đơn giản, dễ dàng. Biết chính xác doanh thu của từng đại lý, cộng tác viên mà không cần báo cáo cuối tháng",
+        "advise": "Đặt lịch tư vấn",
+        "register_demo": "Đăng ký Demo",
+        "introduce": "Giới thiệu",
+        "product": "Sản phẩm",
+        "suport": "Hỗ trợ",
+        "distributed_network": "Mạng lưới kinh doanh"
+    },
+    "contents": {
+        "value_for_customer": "Giải pháp sẽ giúp bạn",
+        "advise": "Đặt lịch tư vấn",
+
+        "content1": "Dễ dàng xây dựng 'chợ' sản phẩm cho riêng mình",
+        "label1_1": "Giải pháp quản lý đa dạng sản phẩm, đơn vị sản phẩm thông minh",
+        "desc1_1": "Bạn có thể dễ dàng xây dựng danh sách sản phẩm theo ngành hàng, đơn vị tính, giá, tính chất sản phẩm.... một cách dễ dàng, linh hoạt và dễ quản lý",
+        "label1_2": "Bạn có thể thiết lập chính sách giá dễ dàng cho đại lý",
+        "desc1_2": "Giải pháp giúp bạn cài đặt chính sách mua nhiều giảm giá theo khung số lượng hàng hóa, cho đại lý dễ dàng lựa chọn nhập hàng của bạn",
+
+        "content2": "Giúp bạn mở rộng mạng lưới ở bất cứ đâu",
+        "label2_1": "Quản trị đa kho trên 1 nền tảng duy nhất",
+        "desc2_1": "Bạn có thể dễ dàng thiết lập kho hàng ở bất kỳ đâu giúp mở rộng mạng lưới kinh doanh dễ dàng",
+        "label2_2": "Giúp bạn biết chính xác lượng hàng hóa trong mỗi kho",
+        "desc2_2": "Giải pháp giúp bạn quản lý chính xác số lượng hàng hóa trong kho, quản lý luân chuyển kho chính xác và kịp thời",
+
+        "content3": "Thúc đẩy kinh doanh đại lý, CTV ngay lập lức",
+        "label3_1": "Nắm được doanh thu của đại lý, CTV theo thời gian thực",
+        "desc3_1": "Không cần chờ đại lý báo cáo hay xem lịch sử cuối tháng. Giải pháp giúp bạn xem được doanh số của từng đại lý theo thời gian thực. Qua đó bạn có thể xây dựng cơ chế thưởng đại lý kịp thời, thúc đẩy tối đa việc bán hàng của đại lý",
+
+        "content4": "Nắm bắt tình hình hàng hóa ra vào đơn giản",
+        "label4_1": "Quản lý sản phẩm dễ dàng",
+        "desc4_1": "Tồn kho sản phẩm được cập nhật liên tục đều đặn giúp bạn chủ động trong việc điều tiết nhập hàng và xả hàng",
+
+        "content5": "Quản lý thanh toán, công nợ linh hoạt",
+        "label5_1":"Thanh toán 1 lần, nhiều lần linh hoạt",
+        "desc5_1": "Giải pháp giúp bạn quản lý thanh toán, phương thức thanh toán,hình thức thanh toán đa dạng. Số lần thanh toán linh hoạt",
+        "label5_2": "Quản lý công nợ, nhắc lịch thanh toán",
+        "desc5_2": "Giúp bạn quản lý công nợ dễ dàng hơn, nhắc lịch thanh toán theo đợt chủ động, bạn không cần tra soát theo kỳ thanh toán",
+
+        "content6": "Đào tạo đại lý dễ dàng",
+        "label6_1" :"Giải pháp giúp bạn đào tạo đại lý chuyên nghiệp, thường xuyên, dễ dàng",
+        "desc6_1": "Chúng tôi cung cấp kết hợp giải pháp Đào tạo nội bộ, giúp bạn có thể tổ chức những buổi đào tạo sản phẩm, training chuyên môn cho đại lý, công tác viên... một cách chuyên nghiệp, đầy đủ và liên tục"
+    },
+    "suitable": {
+        "header": "Giải pháp Ores dành cho",
+        "label1" : "Tổng kho phân phối ",
+        "label2": "Doanh nghiệp sản xuất",
+        "label3": "Doanh nghiệp phân phối"
+     },
+     "features": {
+        "header": "Mạng lưới kinh doanh",
+        "desc": "Giải pháp xây dựng và quản trị hàng ngàn đại lý, cộng tác viên trên một nền tảng",
+
+        "prod_label": "Quản trị sản phẩm",
+        "prod_desc1": "Danh sách sản phẩm",
+        "prod_desc2":"Quản trị đơn vị tính",
+        "prod_desc3": "Quản trị ngành hàng",
+        "prod_desc4": "Thiết lập giá",
+        "prod_desc5": "In mã vạch sản phẩm",
+        "prod_desc6": "Quản lý bảo hành",
+        "prod_desc7": "Quản trị thuế",
+
+        "wh_label": "Tính năng kho",
+        "wh_desc1": "Quản trị đa kho",
+        "wh_desc2": "Xuất nhập kho",
+        "wh_desc3": "In phiếu xuất nhập kho",
+        "wh_desc4": "Kiểm kho",
+        "wh_desc5": "Quản lý đóng gói",
+        "wh_desc6": "Quản lý đặt hàng",
+        "wh_desc7": "Quản lý nhà cung cấp",
+        "wh_desc8": "Quản lý nhà phân phối",
+        "wh_desc9": "Luân chuyển kho",
+        "wh_desc10": "Quản lý bảo hành",
+        "wh_desc11": "Quản lý tồn kho",
+        "wh_desc12": "Chợ sỉ",
+
+        "acc_label": "Tính năng kế toán",
+        "acc_desc1": "Quản lý pt thanh toán",
+        "acc_desc2": "Quản lý tài khoản thanh toán",
+        "acc_desc3": "Lập phiếu thu",
+        "acc_desc4": "Đối soát phiếu thu",
+        "acc_desc5": "In hóa đơn thanh toán",
+        "acc_desc6": "Thanh toán nhiều lần",
+        "acc_desc7": "Nhắc lịch thanh toán",
+
+        "care_label": "Chăm sóc khách hàng",
+        "care_desc1": "Chăm sóc qua điện thoại",
+        "care_desc2": "Bán hàng qua Facebook cá nhân",
+        "care_desc3": "Bán hàng qua Facebook page",
+        "care_desc4": "Chăm sóc qua Zalo cá nhân",
+        "care_desc5": "Chăm sóc qua Zalo OA",
+        "care_desc6": "Email chăm sóc khách hàng",
+        "care_desc7": "SMS chăm sóc khách hàng",
+        "care_desc8": "Tổng đài call Center CSKH",
+        "care_desc9": "Nhắc lịch chăm sóc khách hàng",
+        "care_desc10": "Báo giá",
+        "care_desc11": "Lên đơn",
+
+        "shipping_label" :"Tính năng vận chuyển",
+        "shipping_desc1": "Quản lý đơn vị vận chuyển",
+        "shipping_desc2": "Trạng thái vận chyển",
+        "shipping_desc3": "Thời gian vận chuyển",
+        "shipping_desc4": "Vận đơn",
+        "shipping_desc5": "Đối soát đơn hàng",
+
+        "train_label": "Tính năng đào tạo",
+        "train_desc1" :"Tích hợp hệ thống đào tạo nội bộ"
+
+     },
+     "products": {
+        "product": "Sản phẩm",
+        "label1": "Ultimate",
+        "desc1": "Giải pháp bán hàng đa điểm chạm, đa kho chuyên sâu dành cho doanh nghiệp",
+        "label2": "POS",
+        "desc2": " Nền tảng giúp bạn tối ưu hiệu suất phòng kinh doanh sử dụng chức năng Telesale",
+        "label3": "Telesale",
+        "desc3": "Nền tảng giúp bạn tối ưu hiệu suất phòng kinh doanh sử dụng chức năng Telesale",
+        "label4": "Center",
+        "desc4": "Nền tảng tối ưu hóa tuyển sinh đa kênh cho các trung tâm đào tạo",
+        "label5": "Social Hub",
+        "desc5": "Bán ngàn đơn mỗi tháng trên mạng xã hội",
+        "contact": "Liên hệ hotline +024 73 032 333 để được tư vấn"
+     }
+}

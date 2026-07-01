@@ -1,0 +1,7 @@
+{
+  "route_name": {
+    "login": "Đăng nhập",
+    "register": "Đăng ký",
+    "sale": "Sales",
+  }
+}

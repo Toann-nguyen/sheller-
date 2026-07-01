@@ -1,0 +1,10 @@
+/* Định nghĩa màu cam cho Pagination */
+.custom-pagination .ant-pagination-item-active a, 
+.custom-pagination .ant-pagination-item a:hover {
+  color: #fa5430; /* Đổi màu chữ khi được chọn hoặc khi di chuột qua */
+}
+
+.custom-pagination .ant-pagination-item-active, 
+.custom-pagination .ant-pagination-item a:hover {
+  border-color: #fa5430; /* Đổi màu viền khi được chọn hoặc khi di chuột qua */
+}

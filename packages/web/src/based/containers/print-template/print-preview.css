@@ -1,0 +1,17 @@
+.receipt-footer--real {
+    display: none;
+}
+
+.receipt-footer--fake {
+    display: block;
+}
+
+@media print {
+    .receipt-footer--real {
+        display: block;
+    }
+
+    .receipt-footer--fake {
+        display: none;
+    }
+}

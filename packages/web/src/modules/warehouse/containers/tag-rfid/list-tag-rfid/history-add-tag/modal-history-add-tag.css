@@ -1,0 +1,12 @@
+.modal-history-add-tag.ant-modal {
+    width: 900px !important;
+}
+
+.modal-history-add-tag .ant-modal-content {
+    /* display: flex; */
+    /* flex-direction: column;
+    justify-content: center;
+    align-items: center; */
+    padding: 0;
+    border-radius: 0;
+}

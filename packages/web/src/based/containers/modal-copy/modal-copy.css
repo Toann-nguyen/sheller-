@@ -1,0 +1,9 @@
+.ant-modal-copy-common .ant-modal {
+    width: 600px !important;
+    height: 314px !important;
+}
+
+.ant-modal-copy-common .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

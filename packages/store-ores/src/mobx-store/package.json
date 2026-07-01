@@ -1,0 +1,6 @@
+{
+  "name": "mobx-web-store",
+  "private": true,
+  "license": "MIT",
+  "main": "index"
+}

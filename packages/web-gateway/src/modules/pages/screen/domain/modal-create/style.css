@@ -1,0 +1,8 @@
+.ant-domain.ant-modal {
+    width: 900 !important;
+    height: 302px
+}
+.ant-domain .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

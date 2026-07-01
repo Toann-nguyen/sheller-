@@ -1,0 +1,30 @@
+{
+  "name": "react-vrm-ws-connector",
+  "version": "1.0.2",
+  "description": "",
+  "private": true,
+  "main": "index",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/uuid": "^10.0.0",
+    "typescript": "^5.5.2"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.51.9",
+    "axios": "1.6.3",
+    "react": "18.2.0",
+    "react-dom": "^18.2.0",
+    "react-use-websocket": "^4.8.1",
+    "uuid": "^10.0.0"
+  },
+  "publishConfig": {
+    "registry": "https://artifact.8xff.net/artifactory/api/npm/default-npm/"
+  }
+}

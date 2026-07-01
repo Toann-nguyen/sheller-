@@ -1,0 +1,31 @@
+{
+    "header": "Category List",
+    "add_new": "Add New",
+    "search_category": "Enter category name and code",
+    "created_at_new": "Sort by Newest",
+    "created_at_old": "Sort by Oldest",
+    "update": "Update",
+    "move": "Move",
+    "delete": "Delete",
+    "status": "Status",
+    "create_category": {
+        "name": "Category Name",
+        "enter_name": "Enter name",
+        "code": "Category Code",
+        "status": "Status",
+        "lock": "Lock",
+        "unlock": "Unlock",
+        "avatar": "Avatar",
+        "add_new": "Add New",
+        "belong_to_category": "Belong to category",
+        "not_select": "Not selected category",
+        "cancel": "Cancel",
+        "save": "Save",
+        "error_name": "Please enter a name",
+        "error_avatar": "Please select an avatar",
+        "create_success": "Category added successfully",
+        "find_category": "Find category",
+        "confirm": "Confirm",
+        "update_success": "Category updated successfully"
+    }
+}

@@ -1,0 +1,8 @@
+.ant-mass-deny-order.ant-modal {
+    width: 900px !important;
+}
+
+.ant-mass-deny-order .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

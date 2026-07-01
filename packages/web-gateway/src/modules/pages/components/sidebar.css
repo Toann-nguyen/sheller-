@@ -1,0 +1,10 @@
+
+.sidebar {
+  margin: 0;
+  padding: 0;
+  width: 280px;
+  background-color: #142328;
+  position: fixed;
+  height: 100%;
+  overflow: auto;
+}

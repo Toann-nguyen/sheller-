@@ -1,0 +1,7 @@
+export enum APPROVAL_PROJECT_SCREEN {
+    ALL = 0,
+    WAIT_FOR_APPROVAL = 1,
+    APPROVED = 2,
+    REFUSED = 3,
+    CANCELED = 4
+}

@@ -1,0 +1,9 @@
+.ant-all-company {
+    width: 900px !important;
+    height: 545px
+}
+
+.ant-all-company .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

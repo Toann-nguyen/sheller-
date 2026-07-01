@@ -1,0 +1,21 @@
+{
+    "header": "Contact Care Report",
+    "time": "Time",
+    "export_report": "Export Report",
+    "all_employee": "All Employees",
+    "in_date": "By Date",
+    "in_month": "By Month",
+    "in_year": "By Year",
+    "call_number": "Number of Calls",
+    "call_minutes": "Call Duration (Minutes)",
+    "no_reply": "Number of No Replies",
+    "reply": "Number of Replies",
+    "err": "Number of Errors",
+    "real_minutes": "Actual Call Duration",
+    "wait_minutes": "Wait Duration (Minutes)",
+    "contact_number": "Number of Contact Care",
+    "date": "Date",
+    "total": "Total",
+    "total_call": "Total Calls",
+    "employee": "Employee"
+}

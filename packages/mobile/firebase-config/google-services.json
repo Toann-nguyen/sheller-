@@ -1,0 +1,118 @@
+{
+  "project_info": {
+    "project_number": "731572405376",
+    "project_id": "reseller-b62ad",
+    "storage_bucket": "reseller-b62ad.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:731572405376:android:d0b152d61fb48cb1a25265",
+        "android_client_info": {
+          "package_name": "com.oresplus.android"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "731572405376-tkqks765e25tn9l9ies1rd69ruvmhqjh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5Th0ahdgJCL_vRmJAe8-M1f5rGluQK-E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "731572405376-tkqks765e25tn9l9ies1rd69ruvmhqjh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "731572405376-lrrvtn09tu677c2hik5dbiums27pjgc3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.appows.ios"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:731572405376:android:7f4d8134494e0d4fa25265",
+        "android_client_info": {
+          "package_name": "go.ores.vn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "731572405376-tkqks765e25tn9l9ies1rd69ruvmhqjh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5Th0ahdgJCL_vRmJAe8-M1f5rGluQK-E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "731572405376-tkqks765e25tn9l9ies1rd69ruvmhqjh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "731572405376-lrrvtn09tu677c2hik5dbiums27pjgc3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.appows.ios"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:731572405376:android:3bc7576c1e7263e0a25265",
+        "android_client_info": {
+          "package_name": "ows.com.vn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "731572405376-tkqks765e25tn9l9ies1rd69ruvmhqjh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5Th0ahdgJCL_vRmJAe8-M1f5rGluQK-E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "731572405376-tkqks765e25tn9l9ies1rd69ruvmhqjh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "731572405376-lrrvtn09tu677c2hik5dbiums27pjgc3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.appows.ios"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

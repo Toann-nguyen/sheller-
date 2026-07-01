@@ -1,0 +1,30 @@
+.sale-report-header .dx-datagrid-headers {
+    background-color: #fff !important;
+}
+
+#dataGridContainer .dx-datagrid .dx-row>td {
+    padding: 0;
+    border-right: 1px solid #d3d3d3;
+}
+
+#dataGridContainer .dx-datagrid-headers.dx-header-multi-row .dx-datagrid-content .dx-datagrid-table .dx-row.dx-header-row>td {
+    vertical-align: middle;
+    flex: "none";
+    border-right: 1px solid #d3d3d3;
+}
+
+/* #dataGridContainer .dx-datagrid-rowsview .dx-row.dx-row-lines:first-child {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    border-bottom: 1px solid #d3d3d3;
+} */
+
+.dx-datagrid .dx-datagrid * {
+    font-family: 'SF Pro Display';
+}
+
+.dx-theme-fluent .dx-datagrid-headers.dx-datagrid-nowrap.dx-bordered-top-view {
+    border-radius: 0 !important;
+}

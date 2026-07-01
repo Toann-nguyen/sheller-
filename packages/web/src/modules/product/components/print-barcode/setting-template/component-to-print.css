@@ -1,0 +1,15 @@
+.component-to-print {
+    display: none;
+    /* visibility: hidden;
+    position: fixed;
+    top: 0; */
+}
+
+@media print {
+    .component-to-print {
+        display: block;
+        /* 
+        visibility: visible;
+        position: unset; */
+    }
+}

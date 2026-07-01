@@ -1,0 +1,9 @@
+.ant-contracts-setup.ant-modal {
+    width: 900px !important;
+    height: 500px !important;
+}
+
+.ant-contracts-setup .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

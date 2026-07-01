@@ -1,0 +1,70 @@
+/* vietnamese */
+@font-face {
+    font-family: 'SF Pro Display';
+    font-weight: 100;
+    font-style: normal;
+    src: url("./SF-Pro-Display-100.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    font-style: normal;
+    font-weight: 200;
+    src: url("./SF-Pro-Display-200.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    font-style: normal;
+    font-weight: 300;
+    src: url("./SF-Pro-Display-300.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    font-style: normal;
+    font-weight: 400;
+    src: url("./SF-Pro-Display-400.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    font-style: normal;
+    font-weight: 400;
+    src: url("./SF-Pro-Display-400.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    font-style: normal;
+    font-weight: 500;
+    src: url("./SF-Pro-Display-500.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    font-style: normal;
+    font-weight: 600;
+    src: url("./SF-Pro-Display-600.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    font-style: normal;
+    font-weight: 700;
+    src: url("./SF-Pro-Display-700.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    font-style: normal;
+    font-weight: 800;
+    src: url("./SF-Pro-Display-800.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: 'SF Pro Display';
+    font-style: normal;
+    font-weight: 900;
+    src: url("./SF-Pro-Display-900.woff2") format("woff2");
+}

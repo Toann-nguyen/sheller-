@@ -1,0 +1,119 @@
+{
+    "header": {
+        "header":"Nền tảng giúp bạn tối ưu hiệu suất phòng kinh doanh sử dụng chức năng Telesale",
+        "desc": "Giúp phòng kinh doanh sử dụng chức năng Telesale một cách dễ dàng, không cần quay số thủ công, tối đa hóa năng suất làm việc của nhân sự. Giúp doanh nghiệp tiết kiệm thời gian và chi phí, tăng trưởng doanh thu tối đa",
+        "advise": "Đặt lịch tư vấn",
+        "register_demo": "Đăng ký Demo"
+    },
+    "contents": {
+        "value_for_customer": "Giá trị mang đến cho khách hàng",
+
+        "content1" :"Không bỏ sót contact",
+        "label1_1" :"Thông báo ngay lập lức",
+        "desc1_1": "Bạn phải bỏ ra nhiều chi phí để có 1 contact, contact đó cần được chăm sóc kỹ càng. Bất kể khi nào có contact, đổ về từ nguồn nào cũng được hệ thống cập nhật và thông báo cho Tư vấn viên NGAY LẬP TỨC",
+        "label1_2":"Quản trị contact tập trung",
+        "desc1_2": "Contact được tổng hợp và lưu trữ tập trung, bạn sẽ dễ dàng quản trị và khai thác",
+
+        "content2": "Bán hàng dễ dàng, X2 năng xuất",
+        "label2_1": "Chỉ cần 1 chiếc Smartphone",
+        "desc2_1": "Nhân viên của bạn vừa có thể gọi tư vấn khách hàng, vừa note được thông tin mà còn vừa gửi thông tin cho khách hàng thông qua tích hợp tin nhắn Facebook, Zalo ngay trên 1 màn hình smart phone",
+        "label2_2": "Chỉ cần 1 tab trên máy tính",
+        "desc2_2": " Nhân viên của bạn sẽ không cần phải mở quá nhiều tab làm việc cùng lúc. Giúp tăng gấp đôi năng xuất làm việc của nhân viên, gấp đôi số lượng contact được chăm sóc so với thông thường",
+
+        "content3" :"Tối ưu hóa hiệu suất của nhân sự",
+        "label3_1": "Tối ưu hóa kịch bản bán hàng - CSKH",
+        "desc3_1": "Hệ thống lưu trữ lịch sử chăm sóc từng điểm chạm với khách hàng như: Lịch sử nhắn tin, lịch sử cuộc gọi, ghi âm cuộc gọi, lý do chăm sóc,... Giúp nhân viên có thể xem, nghe lại và tối ưu kịch bản chăm sóc khách hàng tốt hơn",
+        "label3_2" : "Không bị mất dữ liệu, dễ dàng xem lại",
+        "desc3_2": "Lưu trữ lịch sử chăm sóc giúp nhân viên mới dễ dàng nắm được toàn bộ thông tin mà không cần bàn giao, nắm được công việc dễ dàng. Bạn sẽ không mất quá nhiều thời gian đào tạo nhân sự mới mà nhân sự mới có thể bắt kịp tiến độ một cách nhanh chóng. Đảm bảo KPI mà bạn giao",
+
+        "content4": "Quản lý rảnh tay",
+        "label4_1": "Tự động lọc trùng contact",
+        "desc4_1": "Hệ thống có tính năng lọc trùng contact tự động, không mất nhiều thời gian để lọc trùng",
+        "label4_2": "Phân chia, thu hồi contact chủ động",
+        "desc4_2": "Có thể cài đặt phân chia contact theo kịch bản, chỉ bằng 1 click, tiết kiệm thời gian",
+        "label4_3": "Báo cáo theo mục đích",
+        "desc4_3": "Hệ thống báo cáo theo doanh thu, chi phí, chất lượng contact, nhân sự, tương tác mạng xã hội... giúp quản lý không cần tổng hợp báo cáo, xem được hiệu quả kinh doanh trong thời gian thực",
+
+        "advise" :"Đặt lịch tư vấn"
+    },
+    "features":  {
+        
+        "header": "Tính năng",
+        "sell_label":"Tính năng bán hàng",
+        "sell_desc1":"Bán hàng qua điện thoại",
+        "sell_desc2": "Bán hàng qua Facebook cá nhân",
+        "sell_desc3": "Bán hàng qua Facebook page",
+        "sell_desc4": "Lọc trùng contact",
+        "sell_desc5": "Phân chia contact cho tưng sale",
+        "sell_desc6": "Tổng đài call Center",
+        "sell_desc7": "Bán hàng qua Zalo OA",
+        "sell_desc8": "Ghi âm cuộc gọi",
+        "sell_desc9": "Lưu trữ lịch sử CSKH",
+        "sell_desc10": "Bán hàng qua Zalo cá nhân",
+        "sell_desc11": "Thu hồi contact",
+        "sell_desc12": "Gửi Email CSKH",
+
+        "prod_label": "Quản trị sản phẩm",
+        "prod_desc1": "Danh sách sản phẩm",
+        "prod_desc2":"Quản trị đơn vị tính",
+        "prod_desc3": "Quản trị ngành hàng",
+        "prod_desc4": "Thiết lập giá",
+        "prod_desc5": "In mã vạch sản phẩm",
+        "prod_desc6": "Quản lý bảo hành",
+        "prod_desc7": "Quản trị thuế",
+
+        "customer_label": "Quản lý khách hàng",
+        "customer_desc1" :"Danh sách khách hàng",
+        "customer_desc2" :"Nhóm khách hàng",
+        "advise" :"Đặt lịch tư vấn"
+    },
+    "suitable": {
+        "header": "Sản phẩm phù hợp với",
+        "desc1": "Bạn đang làm chủ, hay làm quản lý trong công ty thuộc lĩnh vực: Giáo dục, Bất động sản, Thực phẩm chức năng hay một công ty sản phẩm, dịch vụ nào đó có phòng Telesale.",
+        "desc2": "Hàng ngày bạn vẫn đang phải mất nhiều giờ để: Kiểm tra lọc trùng data, Phân chia số cho nhân sự sale thủ công, xem rất nhiều file báo cáo, không kiểm soát được chất lượng từng cuộc gọi của nhân viên... ",
+        "desc3": "Bạn không biết chính xác được nhân viên của mình có thể đảm nhận bao nhiêu contact mói phù hợp với năng lực của họ, luôn trong tình trạng phải chạy theo KPI mà chưa có một phương án cụ thể nào. ",
+        "desc4": "Bạn luôn muốn nhân sự của mình có thể chủ động tối ưu kịch bản chăm sóc khách hàng nhưng lại không có nhiều thời gian dành cho việc đó."
+    },
+    "salient_features":  {
+        "header": "Tính năng nổi bật của chúng tôi",
+        "check1": "Tự động lọc trùng Contact tự động",
+        "check2": "Phân chia cocontact ntact, thu hồi",
+        "check3": "Tích hợp Chat với khách hàng trực tiếp",
+        "check4": "Có tính dịch vụ tích hợp tổng đài Call Center",
+        "comment": "99.9% Customer Satisfaction based on 750+ reviews and 20,000 Objective Resource",
+        "question": "Bạn có bất kỳ câu hỏi nào, hãy liên hệ với chúng tôi",
+        "call_number": "+024 73 032 333",
+        "advise" :"Đặt lịch tư vấn",
+        "": ""
+    },
+    "price_list": {
+        "header": "Bảng giá",
+        "desc":"Nền tảng giúp bạn tối ưu hiệu suất phòng kinh doanh sử dụng chức năng Telesale",
+        "Standard": "Standard",
+        "Profesional": "Profesional",
+        "Enterprise": "Enterprise",
+        "person": "Người",
+        "month": "Tháng",
+        "buy_two_year": "Mua 2 năm chỉ còn",
+        "use_max_five":" Số lượng người dùng tối đa 5 người",
+        "use_max_thirty":" Số lượng người dùng tối đa 30 người",
+        "unlimited": "Không giới hạn người dùng",
+        "advise": "Đặt lịch tư vấn",
+        "sell_label": "Chức năng bán hàng",
+        "s_desc1": "Bán hàng Telesale",
+        "s_desc2": "Kết nối bán hàng trên 5 Facebook cá nhân",
+        "s_desc3": "Kết nối bán hàng trên 1 Facebook Page",
+        "s_desc4": "Kết nối bán hàng trên 5 Zalo cá nhân",
+        "s_desc5": "2Gb lưu trữ lịch sử (trong 3 tháng)",
+        "p_desc1": "Bán hàng Telesale",
+        "p_desc2": "Kết nối bán hàng trên 10 Facebook cá nhân",
+        "p_desc3": "Kết nối bán hàng trên 5 Facebook Page",
+        "p_desc4": "Kết nối bán hàng trên 10 Zalo cá nhân",
+        "p_desc5": "5 Gb Lưu trữ trong 06 tháng",
+        "e_desc1": "Kết nối không giới hạn Facebook cá nhân",
+        "e_desc2": "Kết nối bán hàng trên 10 Facebook Page",
+        "e_desc3": "Kết nối không giới hạn Zalo cá nhân",
+        "e_desc4": "Hỗ trợ xác minh 1 Zalo OA",
+        "e_desc5": "10 Gb Lưu trữ trong 06 tháng"
+    }
+}

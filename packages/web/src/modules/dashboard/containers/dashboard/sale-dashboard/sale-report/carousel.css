@@ -1,0 +1,26 @@
+.slide-text {
+    transition: opacity 0.5s ease-in-out;
+}
+
+.custom-dots-dashboard .slick-dots {
+    position: absolute;
+    bottom: -30%;
+    right: -40%;
+}
+
+.custom-dots-dashboard .slick-dots li {
+    margin: 0;
+}
+
+.custom-dots-dashboard .slick-dots li button:before {
+    text-align: center;
+    font-size: 10px;
+    line-height: 10px;
+    color: gray
+}
+
+.hidden-slide {
+    visibility: hidden;
+    position: absolute;
+    /* width: 100%; */
+}

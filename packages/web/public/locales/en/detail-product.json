@@ -1,0 +1,18 @@
+{
+    "detail-product-modal": {
+        "title": "Select Product Attributes",
+        "rate": "Rating",
+        "buy": "Sold",
+        "unit": "Unit",
+        "quantity": "Quantity",
+        "add_to_cart": "Add to Cart",
+        "buy_now": "Buy Now",
+        "information": "DETAILS",
+        "description": "PRODUCT DESCRIPTION",
+        "not_information": "The product has no detailed information!",
+        "not_description": "The product has no description!",
+        "error_select_config": "Please select the product attributes",
+        "add_product_success": "Product added to the cart",
+        "product_not_setting_price": "Cannot sell as the product price hasn't been set!"
+    }
+}

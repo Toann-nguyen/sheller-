@@ -1,0 +1,16 @@
+.custome-modal-add-product.ant-modal {
+    /* width: 600px !important; */
+    width: 100vw !important;
+    height: calc(100vh - 200px) !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.custome-modal-add-product .ant-modal-content {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    border-radius: unset;
+    width: 900px;
+}

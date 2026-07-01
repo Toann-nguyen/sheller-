@@ -1,0 +1,11 @@
+export enum STEP_APPLICATION {
+    TYPE_APP_STEP1 = 1,
+    ENVIRONMENT_STEP2 = 2,
+    INPUT_DEVICERS_STEP3 = 3,
+    CONFIG_STEP4 = 4
+}
+
+export enum APP_TYPE_STEP1 {
+
+
+}

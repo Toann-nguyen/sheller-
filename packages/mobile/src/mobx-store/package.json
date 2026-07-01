@@ -1,0 +1,6 @@
+{
+  "name": "app-store",
+  "private": true,
+  "license": "MIT",
+  "main": "index"
+}

@@ -1,0 +1,12 @@
+{
+    "list": {
+        "header": "Các kho",
+        "all": "Tất cả",
+        "products": "Các sản phẩm",
+        "total_product": "Tổng các kho",
+        "product": "Sản phẩm",
+        "nameAZ": "Sắp xếp theo tên:A -> Z",
+        "nameZA": "Sắp xếp theo tên:Z -> A",
+        "category": "Ngành hàng"
+    }
+}

@@ -1,0 +1,7 @@
+.ant-setting-rows.ant-modal {
+    width: 900px !important;
+}
+.ant-setting-rows .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

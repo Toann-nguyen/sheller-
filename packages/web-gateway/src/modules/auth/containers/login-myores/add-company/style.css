@@ -1,0 +1,9 @@
+.ant-create-company {
+    width: 600px !important;
+    height: 400px !important;
+}
+
+.ant-create-company .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

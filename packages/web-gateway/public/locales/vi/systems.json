@@ -1,0 +1,17 @@
+{
+    "app": "Ứng dụng",
+    "camera": "Camera",
+    "home": "Home",
+    "setting": "Cài đặt",
+    "api": "API",
+    "manager_use": "Quản lý người dùng",
+    "manager_gfid": "Quản lý thẻ GFID",
+    "warning": "Cảnh báo",
+    "data_label": "Nhãn dữ liệu",
+    "voip": "Microphone/VOID",
+    "status_system": "Trạng thái hệ thống",
+    "add_camera": "Thêm camera",
+    "choose_address": "Chọn địa chỉ",
+    "set_coordinates": "Thiết lập tạo độ",
+    "mask": "Mặt nạ"
+}

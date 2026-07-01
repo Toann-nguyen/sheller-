@@ -1,0 +1,6 @@
+.modal-full-shortcut .ant-modal-content {
+    width: 900px !important;
+    /* height : 437px; */
+    padding: 0;
+    border-radius: 0;
+}

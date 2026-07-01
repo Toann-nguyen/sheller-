@@ -1,0 +1,8 @@
+.ant-upload-administrative-code.ant-modal {
+    width: 900px !important;
+}
+
+.ant-upload-administrative-code .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

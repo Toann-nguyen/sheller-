@@ -1,0 +1,79 @@
+{
+    "header": {
+    "header": "Giải pháp chuyển đổi số toàn diện cho phòng khám",
+    "desc": "Đồng hành chuyển đổi số toàn diện phòng khám, nâng cao chất lượng khám chữa bệnh",
+    "advise": "Đặt lịch tư vấn",
+    "register_demo": "Đăng ký Demo",
+    "medical": "Y tế thông minh",
+    "desc_prod": "Giải pháp chuyển đổi số toàn diện cho phòng khám"
+    },
+    "contents": {
+        "header": "Giải pháp sẽ giúp phòng khám của bạn",
+
+        "content1": "Tối ưu quy trình quản lý vật tư y tế, thiết bị",
+        "label1_1" :"Quản lý dễ dàng sản phẩm bằng mã định danh",
+        "desc1_1": "Giúp quản lý số lượng, Lô, Date sản phẩm một cách dễ dàng",
+        "label1_2": "Tránh thất thoát vật tư, thiết bị",
+        "desc1_2": "Quy trình quản lý chặt chẽ, phân quyền rõ ràng giúp phòng khám quản lý vật tư một cách đầy đủ, chi tiết",
+
+        "content2": "Quản lý kinh doanh phòng khám dễ dàng",
+        "label2_1": "Quản lý dịch vụ, gói dịch vụ, vật tư dễ dàng",
+        "desc2_1": "Dễ dàng quản trị nhiều đơn vị tính, đơn giá, của dịch vụ, sản phẩm một cách rõ ràng, dễ hiểu và thông minh",
+        "label2_2": "Áp dụng công nghệ giúp quy trình bán hàng nhanh hơn",
+        "desc2_2": "Giải pháp giúp tối ưu hóa quy trình bán hàng cho phòng khám, giúp việc lên đơn, in hóa đơn ... nhanh gọn và đơn giản",
+
+        "content3": "Tối ưu hóa dịch vụ chăm sóc khách hàng",
+        "label3_1": "Không bỏ sót lịch chăm sóc khách hàng",
+        "desc3_1": "Nhắc lịch tái khám tự động định kì",
+        "label3_2": "Chăm sóc khách hàng đa kênh",
+        "desc3_2": "Chúng tôi cung cấp giải pháp chăm sóc khách hàng đa kênh trên đa nền tảng: Thông qua điện thoại, Facebook cá nhân, Facebook Fanpage, Zalo cá nhân, Zalo OA, SMS, Email... giúp khách hàng trải nghiệm dịch vụ tốt nhất",
+
+        "advise": "Đặt lịch tư vấn"
+    },
+    "features": {
+        "medical_label": "Quản lý kho vật tư y tế",
+        "medical_desc1": "Quản trị đa kho",
+        "medical_desc2": "Xuất nhập kho",
+        "medical_desc3": "In phiếu xuất nhập kho",
+        "medical_desc4": "Kiểm kho",
+        "medical_desc5": "Quản lý tồn kho",
+        "medical_desc6": "Quản lý nhà phân phối",
+        "medical_desc7": "Quản lý nhà cung cấp",
+        "medical_desc8": "Luân chuyển kho",
+
+        "prod_label": "Quản lý sản phẩm",
+        "prod_desc1": "Danh sách sản phẩm",
+        "prod_desc2":"Quản trị đơn vị tính",
+        "prod_desc3": "Quản trị ngành hàng",
+        "prod_desc4": "Thiết lập giá",
+        "prod_desc5": "In mã vạch sản phẩm",
+        "prod_desc6": "Quản lý bảo hành",
+        "prod_desc7": "Quản trị thuế",
+
+        "acc_label": "Tính năng kế toán",
+        "acc_desc1": "Quản lý pt thanh toán",
+        "acc_desc2": "Quản lý tài khoản thanh toán",
+        "acc_desc3": "Lập phiếu thu",
+        "acc_desc4": "Đối soát phiếu thu",
+        "acc_desc5": "In hóa đơn thanh toán",
+
+        "care_label": "Chăm sóc khách hàng",
+        "care_desc1": "Chăm sóc qua điện thoại",
+        "care_desc2": "Bán hàng qua Facebook cá nhân",
+        "care_desc3": "Bán hàng qua Facebook page",
+        "care_desc4": "Chăm sóc qua Zalo cá nhân",
+        "care_desc5": "Chăm sóc qua Zalo OA",
+        "care_desc6": "Email chăm sóc khách hàng",
+        "care_desc7": "SMS chăm sóc khách hàng",
+        "care_desc8": "Tổng đài call Center CSKH",
+        "care_desc9": "Lưu lịch sử chăm sóc khách hàng",
+        "care_desc10": "Nhắc lịch chăm sóc khách hàng"
+
+    },
+    "suitable": {
+        "header": "Giải pháp Ores dành cho",
+        "label1" : "Phòng khám ",
+        "label2": "Bệnh viện",
+        "label3": "Trung tâm y tế"
+     }
+}

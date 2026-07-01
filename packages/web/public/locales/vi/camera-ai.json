@@ -1,0 +1,33 @@
+{
+    "tracking": {
+        "header": "Giám sát",
+        "all_point_sale": "Tất cả điểm bán",
+        "have": "Có",
+        "point_sale_active": "điểm bán đang hoạt động",
+        "people_new": "người mới",
+        "old_customer": "Khách hàng cũ",
+        "new_customer": "Khách hàng mới",
+        "customer": "Khách hàng",
+        "no_new_customer": "Chưa có khách hàng mới",
+        "no_customer": "Chưa có khách hàng",
+        "and": "và",
+        "skip": "Bỏ qua",
+        "apply": "Áp dụng",
+        "you_see_it_a_new_customer": "Bạn có thấy đây là khách hàng mới?",
+        "yes": "Có",
+        "no": "Không",
+        "please_enter_information": "Vui lòng cập nhật thông tin về người này",
+        "fullname": "Họ và tên",
+        "firstname": "Họ",
+        "lastname": "Tên",
+        "middle_name": "Tên đệm",
+        "phone": "Điện thoại",
+        "email": "Email",
+        "enter_phone": "Nhập số điện thoại",
+        "enter_email": "Nhập email",
+        "contact": "Contact",
+        "please_select_contact_or_customer_sync_data": "Bạn vui lòng chọn contact/khách hàng trong hệ thống để đồng bộ thông tin",
+        "select": "Chọn",
+        "delete":"Xóa bỏ"
+    }
+}

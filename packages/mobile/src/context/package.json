@@ -1,0 +1,6 @@
+{
+  "name": "app-context",
+  "private": true,
+  "license": "MIT",
+  "main": "index"
+}

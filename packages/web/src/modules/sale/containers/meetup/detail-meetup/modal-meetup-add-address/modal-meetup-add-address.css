@@ -1,0 +1,12 @@
+.ant-meetup-add-address.ant-modal {
+    width: 900px !important;
+    height: 567px !important;
+}
+.ant-meetup-add-address .ant-modal-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    border-radius: 0;
+}

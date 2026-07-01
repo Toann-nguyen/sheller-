@@ -1,0 +1,9 @@
+.ant-add-indi {
+    width: 900px !important;
+    height: 545px
+}
+
+.ant-add-indi .ant-modal-content {
+    padding: 0;
+    border-radius: 0;
+}

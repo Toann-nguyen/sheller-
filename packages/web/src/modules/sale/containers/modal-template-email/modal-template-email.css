@@ -1,0 +1,7 @@
+.modal-template-email.ant-modal {
+    width: 900px !important;
+}
+
+.modal-template-email .ant-modal-content {
+    padding: 0px;
+}

@@ -1,0 +1,20 @@
+{
+    "title": "Chi tiết phiếu xuất kho",
+    "export": "XUẤT KHO",
+    "logo": "Logo của doanh nghiệp",
+    "code": "Mã",
+    "printer": "In phiếu xuất kho",
+    "create_at": "Ngày lập phiếu",
+    "person_at": "Người lập phiếu",
+    "warehouse": "Kho hàng",
+    "manage_warehouse": "Quản lý kho",
+    "person_export": "Người xuất kho",
+    "date_export": "Ngày xuất kho",
+    "target_export": "Mục đích xuất kho",
+    "customer": "Khách hàng",
+    "orders":"Các đơn hàng",
+    "create_order": "Ngày tạo đơn",
+    "product/order": "Sản phẩm/đơn hàng",
+    "label": "sản phẩm/ trang",
+    "check_and_export": "Kiểm & xuất hàng"
+}

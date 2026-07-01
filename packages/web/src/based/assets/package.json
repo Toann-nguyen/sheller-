@@ -1,0 +1,6 @@
+{
+    "name": "web-assets",
+    "private": true,
+    "license": "MIT",
+    "main": "index"
+  }

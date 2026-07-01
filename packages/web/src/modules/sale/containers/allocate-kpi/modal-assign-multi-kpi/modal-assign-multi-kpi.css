@@ -1,0 +1,11 @@
+.modal-assign-multi-kpi.ant-modal {
+    width: 900px !important;
+    height: 600px !important;
+}
+.modal-assign-multi-kpi .ant-modal-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}

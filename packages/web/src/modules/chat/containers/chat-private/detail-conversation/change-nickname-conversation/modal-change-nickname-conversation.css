@@ -1,0 +1,11 @@
+
+.modal-change-nickname-conversation.ant-modal {
+    width: 600px !important;
+}
+.modal-change-nickname-conversation .ant-modal-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}

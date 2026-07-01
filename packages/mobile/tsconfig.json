@@ -1,0 +1,79 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "noFallthroughCasesInSwitch": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "noEmit": true,
+    "experimentalDecorators": true,
+    "useDefineForClassFields": true,
+    "target": "esnext",
+    "noImplicitReturns": true,
+    "noImplicitThis": true,
+    "noImplicitAny": false,
+    "importHelpers": true,
+    "strictNullChecks": true,
+    "noUnusedLocals": false,
+    // "baseUrl": "./",
+    /* Basic Options */
+    "lib": [
+      "esnext"
+    ], /* Specify library files to be included in the compilation. */
+    "jsx": "react-native", /* Specify JSX code generation: 'preserve', 'react-native', or 'react'. */
+    "paths": {
+      "app-assets": [
+        "./src/based/assets"
+      ],
+      "app-common": [
+        "./src/based/common"
+      ],
+      "app-component": [
+        "./src/based/components"
+      ],
+      "app-store": [
+        "./src/mobx-store"
+      ],
+      "core-realm": [
+        "./src/realm"
+      ],
+      "core-context": [
+        "../core/src/based/context"
+      ],
+      "core-service": [
+        "../core/src/based/services"
+      ],
+      "core-common": [
+        "../core/src/based/common"
+      ],
+      "core-model": [
+        "../core/src/models"
+      ],
+      "core-store": [
+        "../core/src/stores"
+      ],
+      "core-server": [
+        "../core/src/based/servers"
+      ],
+      "core-config": [
+        "../core/src/based/configs"
+      ],
+      "core-modules": [
+        "../core/src/modules"
+      ],
+      "core-base": [
+        "../core/src/based"
+      ],
+      "core-assets": [
+        "../core/src/based/assets"
+      ],
+    }, /* A series of entries which re-map imports to lookup locations relative to the 'baseUrl'. */
+  }
+  
+}
